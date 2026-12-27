@@ -1,0 +1,152 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=.94]{helvet}
+\usepackage{courier}
+\usepackage{amsmath,amssymb,mathpazo,microtype}
+\usepackage[left=0.86in,right=0.86in,top=0.96in,bottom=0.9in,headheight=16pt,headsep=18pt]{geometry}
+\usepackage{xcolor,fancyhdr,booktabs}
+\usepackage{hyperref}
+\definecolor{navy}{HTML}{142F47}
+\definecolor{teal}{HTML}{00695D}
+\definecolor{muted}{HTML}{496073}
+\definecolor{fog}{HTML}{EAF4F2}
+\hypersetup{pdftitle={Reflected walks | Verification companion},pdfauthor={JB-EE | AI-assisted research},colorlinks=true,urlcolor=teal}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{teal}\bfseries JB-EE \quad / \quad REFLECTED WALKS \quad / \quad VERIFICATION}
+\fancyhead[R]{\sffamily\small\color{muted}V1.1 \quad 27 DEC 2026}
+\fancyfoot[L]{\sffamily\small\color{muted}Lean 4.16.0 \quad / \quad mathlib v4.16.0 \quad / \quad Independent AI audit}
+\fancyfoot[R]{\sffamily\small\color{teal}\bfseries\thepage\quad / \quad 4}
+\renewcommand{\headrulewidth}{0.25pt}
+\renewcommand{\footrulewidth}{0.25pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1.5em}
+\newcommand{\head}[1]{{\fontsize{24}{27}\selectfont\color{navy}#1\par}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\color{teal}\sffamily\bfseries\large #1\par}\vspace{-3pt}}
+\newcommand{\boxeq}[1]{\par\begingroup\setlength{\fboxsep}{10pt}\colorbox{fog}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\centering\color{navy}\large$\displaystyle #1$}}\par\endgroup}
+\newcommand{\E}{\mathbb E}
+\newcommand{\T}{\mathbb T}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\newcommand{\paper}{\href{https://github.com/JB-EE/reflected-walks/blob/main/Reflected-Walks.pdf}{the GitHub preprint (v1.1)}}
+\raggedbottom
+\begin{document}\color{navy}
+\head{First meetings of reflected walks}
+\textbf{What Lean verifies.} One constant governs the mean waiting time, the decay rate and the first correction to exponential survival. The proof establishes its existence and all three error bounds directly. A published square-lattice estimate supplies the constant's value in terms of the Gamma function.
+
+\sub{The experiment}
+Two independent walkers move simultaneously on $\{0,\ldots,n\}^2$. Each picks one of four directions uniformly and reverses any attempted exit. All 16 ordered pairs of attempts count, including choices with identical outcomes. Let $\tau$ be the first tick at which the walkers coincide, counting time zero. Opposite colors cannot meet.
+
+Write $c$ for opposite corners and $\mu$ for the stationary law obtained by folding a uniform same-color pair on the torus of side $2n$. Each coordinate has one lift at an endpoint and two elsewhere. This law includes initial meetings. Put $M=\E_\mu\tau$, $E_0=\E_c\tau$ and $S(t)=\Pr_c(\tau>t)$. On distinct ordered same-color pairs, delete all transitions to meetings. Let $\lambda$ be the spectral radius of the resulting matrix and $D=(1-\lambda)^{-1}$.
+
+\sub{The common constant}
+With $\ell=\log n$, define $c_*=\lim_{n\to\infty}(M/n^2-\ell/\pi)$. For fixed $u>0$ set $t=\lfloor u n^2\ell/\pi\rfloor$. The theorem \code{Meeting.Result.paper} gives
+\boxeq{\begin{aligned}
+D/n^2 &= \ell/\pi+c_*+O(\ell^{-1}),\\
+E_0/n^2 &= \ell/\pi+c_*+2\log 2/\pi+O(\ell^{-1}),\\
+S(t) &= e^{-u}\left(1+\frac{2\log 2+\pi c_*u}{\ell}\right)+O_u(\ell^{-2}).
+\end{aligned}}
+Starting in opposite corners therefore adds $(0.4412712\ldots+o(1))\,n^2$ ticks relative to $M$. The survival correction applies at fixed positive $u$. At $u=0$ survival is exactly one.
+
+\sub{How to read the numbers in the preprint}
+Using the trace estimate on page 2 gives
+\[
+ c_* = c_{\rm r}=\frac13+\frac1\pi\left(\gamma+\log
+ \frac{8\sqrt{2\pi}}{\Gamma(1/4)^2}\right)=0.651500199826\ldots .
+\]
+Thus the corner constant is $1.092771400131\ldots$. The formal proof of this identification takes the trace estimate as an explicit hypothesis. Pages 3 and 4 explain the alternate proof of survival and the joint limit in \paper{}.
+\sub{Checking the original question}
+\href{https://github.com/JB-EE/reflected-walks/blob/main/lean/OMABridge.lean}{\code{OMABridge.lean}} connects the rational survival recursion in Left to Solve to the path counts used here. With $r+2$ sites per side, the change of index is $n=r+1$. The theorem \code{corners\_decay} gives the positive limits along both parities on page 4.
+\newpage
+\head{How the constant emerges}
+\sub{First contact changes the averaging law}
+On the torus of side $L=2n$, let $G$ be the centered Green function for the two-step walk on the even sites. Sum $G(b-\sigma a)$ over the four coordinate reflections $\sigma$. Keep repeated images at walls. At contact this sum becomes $G(0)+h(a)$, where
+\[
+ h(a)=G(2a_1,0)+G(0,2a_2)+G(2a).
+\]
+Write $H_\nu=\E_\nu h(A_\tau)$ for the first walker's lifted position at contact. Summing the potential drift up to the first meeting gives the exact identities
+\[
+ \frac{M}{n^2}=\frac{G(0)+H_\mu}{2},\qquad
+ \frac{E_0}{n^2}=\frac{G(0)+H_c}{2}-2G(n,n).
+\]
+The uniform spatial average of $h$ is $2/3+O(L^{-1})$ by two finite cycle sums. Controlling the change to each first-contact law costs $O(1/\ell)$. An alternating lattice sum gives $G(n,n)=-\log 2/\pi+O(1/\ell)$. This accounts for the full difference of means.
+
+\sub{A direct convergence proof at the origin}
+Let $S_n=\sum_{0<\|p\|_\infty\le n}|p|^{-2}$ on the integer lattice, with $|p|$ the Euclidean norm. Summable errors from successive square shells give $a=\lim(S_n-2\pi\log n)$. Subtract the singular term from the Fourier sum and set
+\[
+ R_n=\sum_{(i,j)\in[-n,n)^2}'\left[
+ \frac{1}{L^2(\sin^2(\pi i/L)+\sin^2(\pi j/L))}
+ -\frac{1}{\pi^2(i^2+j^2)}\right].
+\]
+The prime skips zero. Refining each cell into $m^2$ pieces and bounding the cells near zero separately gives $|R_n-R_{mn}|\le 4072/k^2$ for integers $m,k\ge1$ and $n\ge\max(2k,k^6)$. Comparing two meshes through their product proves convergence. Taking $k=\lfloor\ell/6\rfloor$ eventually gives the required rate. Removing the two extra rims costs at most $5/n$ in $S_n$. Centering removes $1/(2L^2)$ from the normalized trace. Thus $c_*=(a/\pi^2+\lim R_n+2/3)/2$.
+
+\sub{Exactly what remains external}
+Let $F_L$ sum $1/(\sin^2(\pi i/L)+\sin^2(\pi j/L))$ over the same nonzero modes. Lean proves
+\[
+ \frac{F_L}{L^2}-\frac2\pi\left(\log L+\gamma+
+ \log\frac{4\sqrt{2\pi}}{\Gamma(1/4)^2}\right)
+ \ \longrightarrow\ 2(c_*-c_{\rm r}).
+\]
+Even convergence to zero along one unbounded subsequence suffices. \href{https://arxiv.org/pdf/2208.08563#page=2}{Ecevit and Y{\i}ld{\i}r{\i}m, Theorem 1, (1.7)} give $O(L^{-2})$ for this normalized remainder. Their proof is external to the Lean project.
+\newpage
+\head{From mixing to survival}
+The walkers change color on every tick. This creates a second eigenvalue $-\lambda$ of the same modulus, so a one-mode approximation needs justification. The Lean proof uses two consecutive times to control this oscillation. It takes a different route from the eigenmode arguments in Sections 6 and 7 of the preprint.
+
+\sub{A finite estimate for centered tests}
+Work on the covering torus with the uniform same-color pair law. Write $P$ for the unrestricted pair transition and $Q$ for the transition killed at contact, with zero rows and columns at contact. Let $e(x)=\E_x\tau$. The first-contact density bound and the second moment of the image potential imply
+\[
+ \|e-M\|_2^2\le110656\,n^4.
+\]
+Use $V=1000n^2$ and block length $b=20n^2$. For $m=b,b+1$, the mean-time recursion and the kernel bound $Q^m(x,y)\le3\mu(y)$ give
+\[
+ M(1-Q^m\mathbf1)(x)\le |e(x)-M|+4V .
+\]
+Once at least one block has elapsed, symmetry and Cauchy--Schwarz bound the cost of replacing the last killed block by a free block by $15(V/M)\|g\|_2$. Averaging consecutive free steps cancels the alternating mode. The free block then contracts centered tests, so the replacement errors sum geometrically. For $\mu(g)=0$ and $t\ge(k+1)b$,
+\boxeq{\left|\frac{Q^t g(x)+Q^{t+1}g(x)}2\right|
+ \le \left(5\cdot 2^{-k}+100\,V/M\right)\|g\|_2.}
+
+\sub{Two uses of the same estimate}
+\textbf{Reciprocal gap.} Maximizing the Rayleigh quotient on the lifted space gives a nonnegative eigenvector. Averaging over the lifts transfers it to the grid. A modulus bound for complex eigenvalues identifies the radius. Test the estimate on $e-M$ against the eigenvector normalized to mass one. Since $\lambda\ge1-1/M$, taking $t\sim M/10$ keeps $\lambda^t\ge1/2$ eventually. This gives $|D-M|=O(n^2/\ell)$.
+
+\textbf{Strict survival.} Put $E_t=(Q^t e)(c)$. Then $E_{t+1}=E_t-S(t)$. Monotonicity of $S$ converts the estimates at consecutive times into a bound for a single tick. For all sufficiently large $n$ and $t\ge(k+1)b+2$,
+\[
+ \left| S(t)-\frac{E_0}{M}(1-1/M)^t\right|
+ \le 5000(V/M)^2+20\cdot 2^{-k}V/M .
+\]
+At fixed $u>0$ we can take $k$ proportional to $\ell$. The amplitude contributes $2\log 2/\ell$ and the power contributes $\pi c_*u/\ell$. The floor costs $O_u(1/M)$.
+
+\newpage
+\head{Meeting locations and finite grids}
+\sub{Time and place become independent}
+Let $Z$ be the meeting site divided by $n$. For each fixed $u\ge0$, put $t=\lfloor un^2\ell/\pi\rfloor$. Lean proves the following estimate uniformly over functions bounded by one with Lipschitz constant at most one for the sum distance on the unit square.
+\boxeq{\E_c[f(Z)\mathbf1_{\{\tau>t\}}]
+ = e^{-u}\!\int_0^1\!\!\int_0^1 f(x,y)\,dy\,dx+O_u(\ell^{-1}).}
+The first-hit sum starts at $t+1$. Folding supplies endpoint weights in the grid average. The proof bounds its error against the iterated integral and controls the change from the spatial law to the hitting law. At $u=0$ this gives the location estimate by itself.
+
+Lean also proves joint convergence in distribution directly. For $n\ge2$ set $T_n=\pi\tau/(n^2\ell)$. Put $U(a)=\max(0,\min(1,a))$ and $F(u)=1-e^{-\max(u,0)}$. For all real $u,a,b$,
+\[
+ \Pr_c(T_n\le u,\,Z_1\le a,\,Z_2\le b)
+ \longrightarrow F(u)\,U(a)\,U(b).
+\]
+Products of clipped linear functions bound the rectangle indicator from both sides. Shrinking the transition width to zero and subtracting the strict tail from the location law gives this product. The factors describe three independent limits, one exponential of mean one and two uniform on $[0,1]$.
+
+\sub{Every fixed grid}
+For every live same-color start $x$, integer $n\ge1$ and $r=0,1$, the ratio $\Pr_x(\tau>2k+r)/\lambda^{2k+r}$ tends to a strictly positive constant as $k\to\infty$. The normalized lifted operator is a symmetric contraction. Polarization of its decreasing squared orbit norms gives limits for even powers. Connectivity supplies positivity when $n\ge2$. At $n=1$ every live row sums to $1/2$.
+
+\begin{center}\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Grid & Verification & $\lambda$ & $E_0$ & $(E_0-D)/n^2$\\
+\midrule
+$2\times2$ & Exact & $1/2$ & $2$ & $0$\\
+$3\times3$ & Exact$^{*}$ & $\sqrt{(9+2\sqrt{19})/32}$ & $736/151$ & $0.241608$\\
+$5\times5$ & Numerical & $0.9399555984$ & $21.683754$ & $0.314338$\\
+$9\times9$ & Numerical & $0.9873479680$ & $100.973467$ & $0.342731$\\
+$13\times13$ & Numerical & $0.9949029230$ & $247.025109$ & $0.353016$\\
+$17\times17$ & Numerical & $0.9973153949$ & $464.350672$ & $0.358814$\\
+\bottomrule
+\end{tabular}\par
+{\footnotesize $^{*}$Lean verifies the radius and mean exactly. The last column shows rounded differences.}
+\end{center}
+\sub{Review status}
+At JB-EE's direction, OpenAI Codex prepared the proofs, checks and this companion. Separate AI reviews checked the model, the large-grid arguments and the finite-grid statements. All 80 exact grid-versus-torus comparisons passed. Human peer review and priority remain open. The public source includes the build log and tests.
+\end{document}

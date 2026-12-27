@@ -3,7 +3,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amsthm,amssymb,mathpazo,microtype}
 \usepackage[letterpaper,left=1.06in,right=1.06in,top=1.02in,bottom=1.00in,headheight=15pt,headsep=17pt]{geometry}
-\usepackage{xcolor,fancyhdr}
+\usepackage{xcolor,fancyhdr,courier}
 \usepackage[bookmarksnumbered=true]{hyperref}
 \definecolor{link}{HTML}{075D63}
 \definecolor{navy}{HTML}{152E43}
@@ -53,7 +53,7 @@
 \vskip 8pt
 {\large\AuthorName\par}
 \vskip 3pt
-{\small\color{muted}27 December 2026 \quad$\cdot$\quad Preprint v1 \quad$\cdot$\quad AI-generated \quad$\cdot$\quad Not peer reviewed\par}
+{\small\color{muted}27 December 2026 \quad$\cdot$\quad Preprint v1.1 \quad$\cdot$\quad AI-generated \quad$\cdot$\quad Not peer reviewed\par}
 \end{center}
 \begin{abstract}
 \noindent
@@ -89,7 +89,7 @@ MathOverflow~281364 asks whether the exponential decay on a two-by-two grid pers
 
 Kwa\'snicki identified the killed-chain approach in the original comments. The Left to Solve discussion \cite{post} gives the fixed-grid exponential rate, the two parity classes, the four reflected images and $1-\lambda=\Theta(1/(n^2\log n))$. We build on that argument to obtain \eqref{gap}--\eqref{surv}.
 
-For comparison, Cox \cite[Theorem 4 and (1.9)]{cox} treats the limiting law on a torus in continuous time. Torney \cite{tor} studies the periodic lattice with a single trap. Giuggioli and Sarvaharman \cite{gs} treat encounter problems including lazy reflecting walks. The reversal rule here preserves the parity constraint.
+For comparison, Cox \cite[Theorem 4 and (1.9)]{cox} treats the limiting law on a torus in continuous time. Torney \cite{tor} studies the periodic lattice with a single trap. Giuggioli and Sarvaharman \cite{gs} treat encounter problems including lazy reflecting walks. The reversal rule here preserves the parity constraint. Section 9 compares the conclusions with earlier results.
 
 \subsection*{Unfolding the walk}
 Set $L=2n$, $\T=(\Z/L\Z)^2$, and let $H$ consist of points with even coordinate sum. Put $N=|H|=L^2/2$. Fold each coordinate $v$ represented in $[0,L)$ to $\min(v,L-v)$. Ordinary torus walks fold to the prescribed walks, including the doubled inward probabilities at a boundary.
@@ -307,7 +307,7 @@ Here \eqref{place} gives the stationary average of $J$ up to the time-zero mass 
 The companion program \mbox{\emph{reflected\_walk\_checks.py}} works directly on the original grid. For $n=1$ every live row sums to $1/2$. For $n=2$ integer path counts verify the vector identity
 \[
  (16Q_{\rm grid})^4\boldsymbol 1
- =144(16Q_{\rm grid})^2\boldsymbol 1-320\boldsymbol 1.
+ =144(16Q_{\rm grid})^2\,\boldsymbol 1-320\cdot\boldsymbol 1.
 \]
 Thus $S(t+4)=9S(t+2)/16-5S(t)/1024$ as in the repository discussion \cite{post,lean}. The initial values $1,1,23/32,9/16$ give $\E_{\xo}\tau=736/151$ by summation and $\lambda=\sqrt{(9+2\sqrt{19})/32}$.
 
@@ -330,20 +330,68 @@ Limit & 1 & $\infty$ & 0.65150 & 1.09277 & 0.44127\\
 \end{center}
 The last row is theoretical. The finite grids check the model and show how slowly the corrections approach their limits.
 
+\subsection*{Scope of the verification}
+The \href{https://github.com/JB-EE/reflected-walks/tree/main/lean}{Lean companion} defines $c_*=\lim(M/n^2-\ell/\pi)$, proves that this limit exists and proves \eqref{gap}--\eqref{surv} with $c_*$ in place of $\cc$. The identification $c_*=\cc$ uses \cite[Theorem 1]{ey} as an explicit hypothesis. Lean checks the implication. The published lattice theorem itself is outside the formalization.
+
+The code also proves the joint limit through the joint distribution function, with all thresholds real. The fixed-grid result connects directly to the rational recursion \texttt{survive} in \cite{lean}. Its index $r$ counts sites minus two, so $n=r+1$. For every distinct same-color start $x$ and $j=0,1$ it gives
+\[
+ \lim_{k\to\infty}\frac{\Prob_x(\tau>2k+j)}{\lambda^{2k+j}}
+   =a_{x,j}>0.
+\]
+Opposite-color pairs survive forever. Including those pairs in the killed matrix would give radius one. The exact two- and three-site calculations are also proved. Larger numerical rows remain computational checks.
+
+The formal argument takes a different route in Sections 6 and 7, using consecutive times and a mean-time recursion. It verifies conclusions without certifying each step of this exposition.
+
 \smallskip
-\noindent\textbf{AI use and review.} At the direction of JB-EE, OpenAI Codex developed the proofs, searched the literature and wrote the paper and code. Other AI sessions checked the arguments. This preprint has not been peer reviewed or formally verified. Priority remains open.
+\noindent\textbf{AI use and review.} At the direction of JB-EE, OpenAI Codex developed the mathematics, searched the literature and wrote the paper, code and formal proofs. Separate AI sessions checked the arguments and release. The preprint has not undergone human peer review. Priority remains open.
+
+\newpage
+\sect{Relation to earlier work}
+\subsection*{The antipodal value}
+The lattice value in \eqref{antipode} can also be recovered from earlier work. For the even square torus of side $L$ with unit resistors, the resistance between antipodes is
+\[
+ R_L=\tfrac12\big(K(0)-K(n,n)\big).
+\]
+Indeed the graph Laplacian has symbol $4(1-\theta_k)$, and the squared difference of the two characters is $2(1-(-1)^{k_1+k_2})$. This is the square specialization of Izmailian and Huang \cite[(30)]{ih}. Their expansion \cite[(49)--(53)]{ih} gives
+\[
+ R_L=\frac{1}{\pi}\left(\log L+\gamma+
+       \log\frac{8\sqrt{\pi}}{\Gamma(1/4)^2}\right)+O(L^{-2}).
+\]
+To see the normalization, in (51) set both parameters to one. For nome $q=e^{-\pi}$ the elliptic modulus and complementary modulus both equal $1/\sqrt2$. The theta product there is $\theta_2(0,q)\theta_4(0,q)=\sqrt2\,\mathcal K(1/\sqrt2)/\pi$ with $\mathcal K$ the complete elliptic integral of the first kind. Its value is $\Gamma(1/4)^2/(4\sqrt\pi)$ by \cite{dlmf}. Combining the expansion with \eqref{green} recovers $K(n,n)=-\log 2/\pi+O(L^{-2})$. The reflected-walk question is how this number survives the change of law in Lemma~\ref{hit}.
+
+\subsection*{Stationary starts and the time scale}
+Stopping a two-point potential at contact has a precedent in Aldous and Fill \cite[Proposition 14.5]{af} for independent continuous-time walks. Oliveira \cite[Theorem 3.2]{oliveira} treats exponential approximations for hitting a union of targets under mixing and overlap hypotheses.
+
+Theorem 1.2 of Berestycki, Hermon and Teyssier \cite{bht} gives another route to the last comparison in Section 6. Run the pair on a single rate-one Poisson clock. Both $M$ and the maximal quasi-stationary mean $D$ are unchanged, since the killed generator on the live states is $Q-I$. Write $\sigma$ for the continuous hitting time and $f=e-M$. By the Markov property,
+\[
+ M\Prob_x(\sigma\le s)=\E_x(\sigma\wedge s)+
+ \E_x[f(X_s)\ind_{\{\sigma>s\}}]-f(x).
+\]
+At $s=2t_{\rm rel}=O(n^2)$ by \eqref{mix}, contraction and \eqref{var} give $M\norm{\Prob_\cdot(\sigma\le s)}_2\le s+2\norm f_2=O(n^2)$. Thus (1.5) of \cite{bht} gives $1-M/D\le\mu(\mathcal D)+2\norm{\Prob_\cdot(\sigma\le s)}_2^2=O(\ell^{-2})$. This argument concerns the means. The parity correction in discrete time still matters.
+
+\subsection*{Location and the starting law}
+For a quasi-stationary start, independence of exit time and location is classical \cite[Theorem 4.3]{als}. Le Vot et al.\ \cite{lv} distinguish the mean encounter and decay times for confined Brownian particles. Our focus is the singular first-contact estimate, its consequences for the two constants and the survival correction, and the quantitative uniform location law from fixed corners under exit reversal.
+
+\newpage
 
 \begingroup
 \small
-\begin{thebibliography}{9}
+\begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}
 \bibitem{mo} oxonianftw. \href{https://mathoverflow.net/questions/281364}{Verifying if Markov process's dependency on time is not random}. MathOverflow 281364 (2017), including comments by M. Kwa\'snicki.
 \bibitem{post} ckpxgfnksd-max. \href{https://github.com/lefttosolve2/open-math-agents/issues/243639\#issuecomment-7573735139}{Comment on issue 243639}, Left to Solve, open-math-agents. Four reflected images, gap order and small-grid calculation.
-\bibitem{lean} Left to Solve. \href{https://github.com/lefttosolve2/open-math-agents/blob/main/statements/mo-281364.lean}{Registered statement for MO 281364} and \href{https://github.com/lefttosolve2/open-math-agents/issues/386877}{issue 386877} on exponential bounds and the recurrence.
+\bibitem{lean} Left to Solve. \href{https://github.com/lefttosolve2/open-math-agents/blob/8ce2a8367715788ee0dde34874763db6918ae64d/statements/mo-281364.lean}{Registered statement for MO 281364} and \href{https://github.com/lefttosolve2/open-math-agents/issues/386877}{issue 386877} on exponential bounds and the recurrence.
 \bibitem{cox} J. T. Cox. \href{https://www.stat.berkeley.edu/~aldous/260-FMIE/Papers/cox_1989.pdf}{Coalescing random walks and voter model consensus times on the torus in $\Z^d$}. \emph{Ann. Probab.} \textbf{17} (1989), 1333--1366.
 \bibitem{tor} D. C. Torney. \href{https://digital.library.unt.edu/ark:/67531/metadc1058964/}{Eigenmodes of a random walk on a 2-D lattice torus with one trap}. Los Alamos report (1988).
 \bibitem{gs} L. Giuggioli and S. Sarvaharman. \href{https://doi.org/10.1088/1751-8121/ac8587}{Spatio-temporal dynamics of random transmission events: from information sharing to epidemic spread}. \emph{J. Phys. A} \textbf{55} (2022), 375005.
 \bibitem{ey} F. Ecevit and C. Y. Y{\i}ld{\i}r{\i}m. \href{https://arxiv.org/abs/2208.08563}{The pseudoinverse of the Laplacian matrix: Asymptotic behavior of its trace}. arXiv:2208.08563 (2022).
+\bibitem{ih} N. Sh. Izmailian and M.-C. Huang. \href{https://arxiv.org/abs/1005.1434}{Asymptotic expansion for the resistance between two maximum separated nodes on a $M\times N$ resistor network}. \emph{Phys. Rev. E} \textbf{82} (2010), 011125.
+\bibitem{dlmf} NIST Digital Library of Mathematical Functions. \href{https://dlmf.nist.gov/22.2}{22.2.1--2}, \href{https://dlmf.nist.gov/19.25}{19.25.1} and \href{https://dlmf.nist.gov/19.20}{19.20.1--2}. Theta constants, the complete elliptic integral and the symmetric elliptic integral $R_F$.
+\bibitem{af} D. Aldous and J. A. Fill. \href{https://www.stat.berkeley.edu/~aldous/RWG/Book_Ralph/Ch14.S2.html}{Reversible Markov Chains and Random Walks on Graphs}, Chapter 14, Section 2. Unfinished monograph.
+\bibitem{oliveira} R. I. Oliveira. \href{https://arxiv.org/abs/1109.5684}{Mean field conditions for coalescing random walks}. \emph{Ann. Probab.} \textbf{41} (2013), 3420--3461.
+\bibitem{bht} N. Berestycki, J. Hermon and L. Teyssier. \href{https://arxiv.org/abs/2601.03864}{Stationary hitting times on vertex-transitive graphs}. arXiv:2601.03864 (2026).
+\bibitem{als} D. Aristoff, T. Leli\`evre and G. Simpson. \href{https://arxiv.org/abs/1401.4500}{The parallel replica method for simulating long trajectories of Markov chains}. arXiv:1401.4500 (2014).
+\bibitem{lv} F. Le Vot, S. B. Yuste, E. Abad and D. S. Grebenkov. \href{https://arxiv.org/abs/2201.05388}{First-encounter time of two diffusing particles in two- and three-dimensional confinement}. \emph{Phys. Rev. E} \textbf{105} (2022), 044119.
 \end{thebibliography}
 \endgroup
 \end{document}

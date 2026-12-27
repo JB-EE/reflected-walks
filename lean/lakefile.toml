@@ -1,0 +1,12 @@
+name = "reflected-walks-full"
+version = "1.1.0"
+defaultTargets = ["ReflectedWalk"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.16.0"
+
+[[lean_lib]]
+name = "ReflectedWalk"
+roots = ["Absorption", "Aliases", "Alt3", "Antipode3", "Averaging", "Base4", "Basics", "Block", "BoxLipschitz", "BoxTail", "Bridge", "Chain4", "Common3", "Concrete", "Cosecant", "Cutoff3", "Density", "Diamond3", "Early", "ExactMean", "ExactOne", "ExactRadius", "ExactRows", "FixedGrid", "FixedLimit", "Fold3", "FreqBound", "Gap3", "GridPositive", "Growth4", "Hit", "Identify", "Images", "Index3", "JointCDF", "JointMass", "Lattice3", "Lemma3", "Loss", "Lower", "Mean4", "MeanExact", "Mixing", "MixingGap", "MixingSup", "Mod4", "Mod4Gaussian", "Mod4Moment", "Mod4Tilt", "Model4", "Modes", "Modulus", "OMABridge", "OMAStatement", "Occupation", "Origin3", "OriginCell", "OriginConverge", "OriginDef", "OriginSeries", "Parity", "Place", "PlaceFactor", "PlaceGrid", "PlaceIntegral", "PlaceJoint", "PlaceLimit", "PlaceLine", "PlaceProfile", "PlaceRate", "PlaceWindow", "Projection", "Published3", "Radius", "RampArea", "RealKernel", "Refine", "ReflectedWalk", "Regular", "Replacement", "Restart4", "Results", "Scalar", "ScalarLeading", "ScalarPower", "ScalarRatio", "ScalarRec", "Scale", "Scales", "SectionFour", "SectionThree", "Shell", "Shell3", "SmallGrid", "Smooth", "Source", "Spectral", "Square", "Stationary", "Stop3", "Survival", "Tail3", "Torus", "Trace", "Trace4", "TraceNorm", "TraceShift", "TransitionCorner", "TransitionFourier", "TransitionGreen", "TransitionWalk", "UniformHits", "VarBound", "VarFold", "VarGrid", "VarLaw", "VarPerron", "VarQ", "VarRayleigh", "VarTail", "WalkRec", "Window4"]

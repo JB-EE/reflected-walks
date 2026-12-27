@@ -1,0 +1,5 @@
+n=1, exact mean = 3/2, exact difference = 0
+n=2, exact mean = 25/24, exact difference = 0
+n=3, exact mean = 1723/1890, exact difference = 0
+n=4, exact mean = 1385/1632, exact difference = 0
+n=5, exact mean = 48239/59450, exact difference = 0

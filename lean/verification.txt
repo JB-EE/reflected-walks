@@ -1,0 +1,887 @@
+Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+
+SmallGrid.lean  933d5d458e184019891f3eda1e610655ff6f019eed6f48523f8ef09176781a8f
+'Reflected.SmallGrid.initial_counts' does not depend on any axioms
+'Reflected.SmallGrid.tick_eq' does not depend on any axioms
+'Reflected.SmallGrid.survival_three' does not depend on any axioms
+'Reflected.SmallGrid.snapshot_product' does not depend on any axioms
+'Reflected.SmallGrid.product_too_small' does not depend on any axioms
+'Reflected.SmallGrid.recurrence' does not depend on any axioms
+'Reflected.SmallGrid.corner_recurrence' does not depend on any axioms
+
+Common3.lean  3c9a74b54560bc7b804f70dc8af9e2e96fad1be3e8fcfa2e37990eb3462bd69c
+'Meeting.Three.signZ_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Cosecant.lean  6951682ce56d8064feef1b030244abfab6f5d99d1f8d85e3530fabbe5279f3e4
+'Meeting.Four.csc_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Hit.lean  d08ae10899183799f1dccdf8061541f4271cbd50ea7c75fc8ee2e373e2df0432
+'Meeting.marginal_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Hit.dominate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.corner_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.optional' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Modes.lean  f342edaa3c1a40c617072481d719dc0511205a5f7096e18ebd916ef5a79e36c5
+'Meeting.Four.sum_char1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.char1_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.wave_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Images.lean  ee93421cfdb24c9b2bfb28b0e641f45c94dbc1bc35b6f80bee0b94321a102ebd
+'ReflectedWalks.Images.meeting_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.Images.distance_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.Images.W_at_meeting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.Images.W_at_corners' depends on axioms: [propext, Quot.sound]
+'ReflectedWalks.Images.count_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OMAStatement.lean  69e00198c5d56116a9c9574d08ae13aa22afcf07ceeb3e2a5bfd005afad418a6
+'OMA.S_mo_281364.survive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_281364.Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Modulus.lean  23fe96d3613fca70716126ac510434dcb5d2aad8d3c22a24be94b62172231e01
+'Meeting.radial_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.radial_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell.lean  571b0e754c0864eff3418483d30e0ef646b070fb3d30f4793a3009b5e1b6070c
+'Meeting.Four.freq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.line_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.line_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.line_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.plane_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.plane_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Alt3.lean  15268ad8ce7c6622fb3e3ea30c7d934bd33b592f6ba831872c2919bb873e71fd
+'Meeting.Three.alt_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.alt_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Occupation.lean  cd03a5a3827b0f935a7fda61e8114ea5f8bd39fabf03930749cd1da13a5f000f
+'Meeting.Occupation.flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Occupation.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Occupation.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Occupation.vpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Occupation.harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Base4.lean  eff33ec8ed4b812b108fcf0c5f0b90aedf42d8a350fb20edb7ac6003991deb7b
+
+Aliases.lean  7cfd181d12baf3dfcc84a55f88e36ff0e4fc25ecc7b0baffaf578e190209b6c6
+'Meeting.Four.doubled_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.doubled_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.energy_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Replacement.lean  ff69fdef49d559d25e29e7faa85ca51ae6d0c5b10d79be4f070a4053f25236da
+'Meeting.Window.one_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Window.replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Projection.lean  a23811b28ee25fd8426b6fd5337b6407901d6b599bcbb7f8fbadce1d1d007723
+'ReflectedWalks.Projection.project_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.Projection.bounce_inGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.Projection.fold_steps' depends on axioms: [propext, Quot.sound]
+'ReflectedWalks.Projection.fold_step_sum' depends on axioms: [propext, Quot.sound]
+'ReflectedWalks.Projection.fold_tick' depends on axioms: [propext, Quot.sound]
+'ReflectedWalks.Projection.fold_killed' depends on axioms: [propext, Quot.sound]
+'ReflectedWalks.Projection.survival_rows' depends on axioms: [propext, Quot.sound]
+'ReflectedWalks.Projection.project_color' depends on axioms: [propext, Quot.sound]
+'ReflectedWalks.Projection.same_color_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.Projection.opposite_survival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.Projection.live_row_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell3.lean  2e964aa1e227a020417d77c30f4ab572b0f99cf59bf52fe6e161b324f446abf3
+'Meeting.Three.square_leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.shell_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Diamond3.lean  645124c308b8bedd63c2b220ca533e877dc48ec389ea88e819ee18e7a9b2dd2c
+'Meeting.Three.diamond_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Growth4.lean  d2ef4bfc90a260536edf12233e755937db1d25cb54011d6b2fa96d5e639ad0cb
+'Meeting.Four.green_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Parity.lean  0d72ed6a6d910d71f736d948ed3ce479aa5ee6c5422a3f70ec5001e645b91282
+'ReflectedWalks.Parity.trunc_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.Parity.finite_poisson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.Parity.poisson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.Parity.harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.Parity.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.Parity.short_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.Parity.ModeBound.flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.Parity.mode_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.Parity.Mixing.mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.Parity.Mixing.mode_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.Parity.Mixing.short_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.Parity.scaled_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.Parity.stationary_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Bridge.lean  1ff1b4847e043e607b6c881b4a78091106c1d82737ef78e2c913bf8a69b8d320
+'ReflectedWalks.Bridge.site_range' depends on axioms: [propext, Quot.sound]
+'ReflectedWalks.Bridge.move_eq' does not depend on any axioms
+'ReflectedWalks.Bridge.tick_eq' does not depend on any axioms
+'ReflectedWalks.Bridge.survival_eq' depends on axioms: [propext]
+'ReflectedWalks.Bridge.corners_eq' depends on axioms: [propext]
+'ReflectedWalks.Bridge.torus_corners_eq' depends on axioms: [propext, Quot.sound]
+'ReflectedWalks.Bridge.corner_survival_three' depends on axioms: [propext]
+'ReflectedWalks.Bridge.corner_recurrence' depends on axioms: [propext]
+
+Lattice3.lean  bd498d9e00a723fa6fb1a95ed722d3e0ddd227e8c19d7c5a1ec169af8c571173
+'Meeting.Three.part_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.part_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.part_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.weight_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Trace.lean  8b49c49dd31406fde67bb6b3c0bbcab962002e00464d0557b1ea6d4190f397b6
+'Meeting.sum_signedValue_at_meeting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.green_truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.green_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Window.trace_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Window.trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Window.TwoStep.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Window.TwoStep.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Absorption.lean  04cf33cc8724633b24c6c7f7fd38d17605869c2ae269cbc8d39ec1bebdf15b7d
+'Meeting.Four.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UniformHits.lean  d6ade767be7a13b12169d5d4a53eb1a176871dba9d065b8d9f27cd57b1854f89
+'ReflectedWalks.UniformHits.starts_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.UniformHits.shift_preserves_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.UniformHits.shift_step' depends on axioms: [propext, Quot.sound]
+'ReflectedWalks.UniformHits.meeting_diagonals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.UniformHits.first_shift' depends on axioms: [propext, Quot.sound]
+'ReflectedWalks.UniformHits.first_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.UniformHits.single_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.UniformHits.uniform_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.UniformHits.outcomes_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.UniformHits.outcomes_nodup' depends on axioms: [propext, Quot.sound]
+'ReflectedWalks.UniformHits.outcomes_length' depends on axioms: [propext]
+'ReflectedWalks.UniformHits.uniform_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectedWalks.UniformHits.uniform_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FreqBound.lean  b248d2902805b1b1f9deb0b2ff4c4ff5f1ae23a46ab40493ba3fc26cdd4a435a
+'Meeting.Four.sin_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.coeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.real_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.plane_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Mean4.lean  67b040b33e25ed2d35a85efdc558699248c2b7a0e20fc0d4ec4488b8eef4e9df
+'Meeting.Four.meanB_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.ht_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.ht_mean_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.ht_mean_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Averaging.lean  574c712ba8eb7a3818f8bbc0b0c4ec9bcfaf237bb6e4cbafd327f9d261ae7958
+'Meeting.Window.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Window.weighted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Window.log_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Tail3.lean  e771efd6b236116573c2f1d80dada069c4bf483abfe41c535765e59726869d02
+'Meeting.Three.spectral_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Density.lean  f03b5fee9775fc6ce320cd905d7c3e63d038885c573d1efac109c272079c6002
+'Meeting.Occupation.arrival_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Occupation.hit_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Occupation.marginal_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Occupation.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Occupation.compare_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Occupation.early_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Occupation.compare_mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Occupation.density_of_mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Cutoff3.lean  0d190aaded8543bf739707d6e8b8737443845f67c6cc17047729ab9311ab4e3b
+'Meeting.Three.checkerboard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.quadratic_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.compare_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.floor_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Source.lean  ef7b38d26d0cdc41662bb071ef61435f28118d01bb698f825384a40edbb80b05
+'Meeting.source_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.source_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.source_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.corner_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Window.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Early.lean  d06ac5dcd8f314d37e0896a91c167edebcca43bb08e35cb09ffca9ae4912b94c
+'Meeting.marginal_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Occupation.early_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Occupation.corner_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+TraceNorm.lean  030adaf90ee035149486d2b2fbbf0a9416f27f339053cf41ebc8d0b80a9c8387
+'Meeting.Four.K_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.ht_repr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.ht_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MeanExact.lean  c1b19002e6c91faa5e960cf35456b4b4ea1201132f8eab892c9f708403119701
+'Meeting.Four.ht_mean_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.meanQ_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.meanB_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Torus.lean  b956e07438e7f2146965266305e03efefaa1cf9db8a17330e4b4503d7b1daa6e
+'Meeting.Torus.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.transition_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Lemma3.lean  0753b518e775f48f859ae37c9343c5d3bf70c4b89f1ba10ca4635e12b088c00a
+'Meeting.System.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.System.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.System.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.System.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.System.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Stationary.lean  24c654ddd6b711d957433c303160461b341682fde841393ed34d69e3c33ccfc0
+'Meeting.Occupation.smaller_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Occupation.arrival_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Occupation.diagonal_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Occupation.stationary_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+TraceShift.lean  393f06a0cf8f9f440f63179b0f1ba589bcbdd13d11ed7733767d63e1c4d1d07e
+'Meeting.Four.ht_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Square.lean  2bb2107e3c4076b673a35c27d4a833d867d08f54595fd7fe60d953897f19ad7d
+'Meeting.centered_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.System.square_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.System.test_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.System.lemma3' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Scales.lean  40049b612dc068871008fd568f27147bed6305c4ceb0aa2e510a6a8320029416
+'Meeting.tail_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.modulus_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.System.uniform_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Concrete.lean  d2666f4f90248b24822471ea20cfc1f1ab34297e75b2d2af96c460a454d1b8ed
+'Meeting.Torus.graph_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.reference_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.Scenario.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.Scenario.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.Scenario.trace_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Mod4.lean  7bcb59d3ac10fad6b8d03674c7f0249025079aa150ae1bb48b28bdab7f94aa81
+'Meeting.Four.freq_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.signed_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.signed_sum_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.W_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+TransitionWalk.lean  de0c6f51b0ed3abd8708f6c6d2ad599b51d0afb2fe72faadbcce7eaeddae8e00
+'Meeting.Torus.stepState' depends on axioms: [propext, Quot.sound]
+'Meeting.Torus.act_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.kernel_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+TransitionFourier.lean  12a5e0d0a400fff97eb47e44de8c73edb548f0264b14c750e75d3f3a7410d0a4
+'Meeting.Torus.axis_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.wave_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.single_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Mod4Moment.lean  35bc5efe312c25de7de912ae71187953a0ad6c4ee70ec1f5117e9c03a55e4f3e
+'Meeting.Four.dispScale_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.single_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.single_disp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.displacement_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.single_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.single_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.single_convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.single_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.single_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MixingGap.lean  e4577b8dd1a7b07f86516bd59faa6039cf13fa33ae9c9e05a93b9358634a61e5
+'Meeting.Torus.coord_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.theta_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.near_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.near_sum_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RealKernel.lean  c97ffa0d0958df07727e75f427e893d3ade612e07e0c9d75f289a3807a33f80d
+'Meeting.Four.K_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.K_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Mod4Tilt.lean  1daa898039c602e477dfd7f0d94b20bf610c6c69880cb53f5933fb1e2121de28
+'Meeting.Four.translate_add_fin' depends on axioms: [propext, Quot.sound]
+'Meeting.Four.single_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.exponential_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MixingSup.lean  eb393a6146805675187ec6a53623eb6292d8dca9fb11261d8e90f599ce008c5a
+'Meeting.Torus.gauss_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.single_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Restart4.lean  9e85dc2bc31177bb6405a3f39277a3b0f8e5d2472aa8dc188dcb3da0c4664146
+'Meeting.Four.folded_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Mixing.lean  1f88c8703a3ffb7c8aa53016e1fb9a69e9b2921c28c1aa726401c99c3f1ddf2d
+'Meeting.Torus.spectral_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.single_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.two_step_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.pair_mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Chain4.lean  a58b65d5f9b576442d57049ef44d774ee90d5b30669047448160cb8ea4ac8012
+'Meeting.Four.transition_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.state_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.uniform_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Trace4.lean  4b7090d01754013637e2b01e1401548fadd7662a656c6f412e1a162a102f59dc
+'Meeting.Four.trace_ht' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.trace_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.trace_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.trace_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.W_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.trace_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.trace_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+TransitionGreen.lean  5cde900331f2f595208eb4f9b70d0bae5e51cb67e3c42859519fe425d0c9f29f
+'Meeting.Torus.forbidden_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.centered_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.coeff_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.greenTerm_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.reduced_coeff_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.green_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Mod4Gaussian.lean  9db0ace7764c18a1d00a534fb2096396e15bd8c93d3a69b694e23f512795e30f
+'Meeting.Four.manhattan_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+TransitionCorner.lean  4e7efdbaf776d6157eb3988ac1e2a80ebb883131ee5f63ecac4fea9d4cc3e332
+'Meeting.Torus.corner_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.corner_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.uniform_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.uniformScenario' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Torus.cornerScenario' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Model4.lean  f037ed08353ab9db4c81dfc8b36c9f314e56fb06eaf674546a31c94dcf036b1e
+'Meeting.Four.occupation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.stationaryLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.cornersLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.corner_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.stationary_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Window4.lean  90f9fbe34a359f44f3ef2de653208b580559c7ec3056c7468adfa22f6ac8ed15
+'Meeting.Four.signed_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.signed_green' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.green_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.twoStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SectionFour.lean  8925cc42cf6b5c351e4a0a5714e30358e86b6d0a1d1f378bcff15ea2007823f6
+Meeting.Four.green_on_H {n : ℕ} [NeZero (2 * n)] (x : Point n) (hx : ReflectedWalks.UniformHits.parity x = 0) :
+  HasSum (fun t => single (2 * t) 0 x - 1 / (↑(sites n) / 2)) (green n (freq x.1) (freq x.2))
+Meeting.Four.translation_norm {n : ℕ} [NeZero (2 * n)] (z : Point n) :
+  √(unitMass n * ∑ a : Point n, (trace (green n) (ReflectedWalks.UniformHits.translate a z) - trace (green n) a) ^ 2) ≤
+    √shiftC * √(√(dispSq z) / ↑(2 * n))
+'Meeting.Four.green_on_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.translation_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Meeting.Four.trace_mean {n : ℕ} [NeZero (2 * n)] :
+  unitMass n * ∑ a : Point n, trace (green n) a =
+    2 / 3 + √2 / ↑(2 * n) * ((1 + meanQ ^ (2 * n)) / (1 - meanQ ^ (2 * n))) + 1 / (3 * ↑(2 * n) ^ 2)
+Meeting.Four.trace_second {n : ℕ} [NeZero (2 * n)] : unitMass n * ∑ a : Point n, trace (green n) a ^ 2 ≤ 46096
+Meeting.Four.W_second {n : ℕ} [NeZero (2 * n)] (hn : 0 < n) :
+  ∑ x : State n, uniform x * W (green n) (↑x).1 (↑x).2 ^ 2 ≤ 36928
+Meeting.Four.trace_L2 {n : ℕ} [NeZero (2 * n)] (z : Point n) :
+  unitMass n * ∑ a : Point n, (trace (green n) (ReflectedWalks.UniformHits.translate a z) - trace (green n) a) ^ 2 ≤
+    shiftC * dispScale z ^ 2
+Meeting.Four.gaussian {n : ℕ} (hn : 0 < n) (t : ℕ) (ht : t ≤ 4 * sites n) (x y : Point n) :
+  |single t x y| ≤ 2048 / (↑t + 1) * rexp (-(dispSq (y - x) / (8 * (↑t + 1))))
+Meeting.Torus.pair_mixing {n : ℕ} (hn : 0 < n) :
+  ReflectedWalks.Parity.Mixing transition uniform checker (sites n) 576 (rexp (-(4 / ↑(sites n))))
+Meeting.Torus.two_step_mix {n : ℕ} (hn : 0 < n) (t : ℕ) (x y : Point n)
+  (hxy : ReflectedWalks.UniformHits.parity x = ReflectedWalks.UniformHits.parity y) :
+  |single (2 * (t + sites n)) x y - 1 / (↑(sites n) / 2)| ≤ 32 * unitMass n * ratio n ^ t
+Meeting.Four.green_series {n : ℕ} [NeZero (2 * n)] (a b : Point n)
+  (ha : ReflectedWalks.UniformHits.parity a = ReflectedWalks.UniformHits.parity b) (s : Sign) :
+  HasSum (fun t => single (2 * t) b (ReflectedWalks.UniformHits.reflect s a) - 1 / (↑(sites n) / 2))
+    (signedValue (green n) s a b)
+Meeting.Four.stationary_density {n : ℕ} (hn : 0 < n) (a : Point n) :
+  marginal (stationaryLaw hn).w firstSite a ≤ 4 * unitMass n
+Meeting.Four.corner_density {n : ℕ} (hn : 1 < n) (a : Point n) :
+  marginal (cornersLaw ⋯).w firstSite a ≤ (4 * cornerConstant + 4 * (2 + 576)) * unitMass n
+Meeting.Four.first_meeting {n : ℕ} [NeZero (2 * n)] (hn : 1 < n) :
+  |firstAverage (stationaryLaw ⋯).w - traceAverage n| ≤ boundC / Real.log ↑n ∧
+    |firstAverage (cornersLaw ⋯).w - traceAverage n| ≤ boundC / Real.log ↑n
+'Meeting.Four.boundC_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.first_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Four.first_meeting' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Index3.lean  219fce5e70473cc81d5532aee43ab645233f6af4b96c2b66ccc6a898064861e3
+'Meeting.Three.origin_rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.antipode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.origin_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PlaceGrid.lean  d6146af06570170e8c1165f1603ccad038b7864dedccf77ce10c79b0535fb66e
+'Meeting.Place.eval_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Place.centeredTest_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Place.centeredTest_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Place.coord_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Place.eval_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Origin3.lean  2ee285549c7d41b7e5854901b82e70884038136d4b14b7c0733c454ea89d89ff
+'Meeting.Three.originC_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.origin_leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Antipode3.lean  0c226287e021ed73d01b1c8a288c3d032ce9bef5c38723fc286b564509139e37
+'Meeting.Three.antipode_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PlaceLine.lean  96d2750f6813809eceb8a63ba9a735b4a009a352094c7e174cfe20c762ade6d6
+'Meeting.Place.line_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Place.LineLip.integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Place.line_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Published3.lean  cd7de4e694d1b6189127d035442accc5ed047524a7ad4d436aaf4756c721f8b9
+'Meeting.Three.origin_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.lattice_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PlaceWindow.lean  b93fe80de244149c462dddd8f074d799b1e4a2bd705720d3f288ebcd9efc7ac8
+'Meeting.Place.testWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Place.testRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Place.mixed_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Place.window_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Place.test_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Place.gridC_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Place.place_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PlaceIntegral.lean  55c461e85355c218f0852ac4658bd847e7bf7bfa6005edb4d27b6bafbccfa322
+'Meeting.Place.Lip.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Place.Lip.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Place.grid_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Place.grid_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Stop3.lean  362d332cbd58ddaac3bdc3f5b2f0862f11013c0e9a990ab450117d8bd312f213
+'Meeting.Three.even_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.green_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.green_poisson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.contacts_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.contacts_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.graph_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.Wpair_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.Wpair_poisson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.Wpair_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.Wpair_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.Wpair_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.firstTime_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.firstTime_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.mean_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.survival_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.survival_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.mean_first_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.stopped_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.stopped_Wpair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.stop_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.stop_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.mean_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.mean_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.gap_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Place.lean  322d8d2e9b386f7ebe65facce990ee07e365c93736fd71d5f8b70ba197c2fc87
+'Meeting.Place.Bounded.eval_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Place.Bounded.integral_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Place.lip_of_euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Place.placeC_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Place.place' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RampArea.lean  e6fde9b5acf7a08d3262235e876ab0575106c24075486942b5954d7c05c62afc
+'Meeting.Box.ramp_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Fold3.lean  d003b3b46d39a32cd073f16caf1a9112fe5b003e74a7e590d1c1fc7bc5aab655
+'Meeting.Three.survival_folded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.mean_folded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.survival_corners_folded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.mean_corners_folded' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gap3.lean  9e0b4fa92f203085db0181541b435aee5ef99657c34051ce01b6e6e284118a14
+'Meeting.Three.gap_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.gap_log_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.gap_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BoxLipschitz.lean  eefaec4571ef817d1f06e0846c7dcadfaf88476831823fb0da1d09069317556e
+'Meeting.Box.test_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Box.brackets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Box.test_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SectionThree.lean  36590b90cb02b77f553c9038f66ea2a604aef9618300427759bdac7315a72642
+'Meeting.Three.gap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.trace_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.stationary_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.corner_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.stationary_leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.stationary_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.corner_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.sharp_means' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.conditional_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Meeting.Three.stop_point {n : ℕ} [NeZero (2 * n)] (hn : 0 < n) (x : Meeting.Torus.State n) :
+  let law := Meeting.Four.occupation hn (fun y => if y = x then 1 else 0) ⋯ ⋯;
+  Meeting.Three.mean law =
+    ↑(Meeting.Torus.sites n) / 2 / 4 *
+      (Meeting.Four.green n 0 0 + Meeting.Four.firstAverage law.w - Meeting.Three.Wpair x)
+Meeting.Three.mean_first_moment {n : ℕ} {p : Meeting.Torus.State n → ℝ}
+  (o : Meeting.Occupation Meeting.Torus.transition p Meeting.Torus.touch) :
+  HasSum (fun k => ↑k * Meeting.Three.firstTime o k) (Meeting.Three.mean o)
+Meeting.Three.mean_corners_folded {n : ℕ} (hn : 0 < n) :
+  HasSum
+    (fun t =>
+      ↑(ReflectedWalks.Projection.killed (ReflectedWalks.Projection.bounce n) id (fun x x => 1) t (0, 0) (n, n)) /
+        16 ^ t)
+    (Meeting.Three.mean (Meeting.Four.cornersLaw hn))
+Meeting.Three.antipode_bound {n : ℕ} [NeZero (2 * n)] (hn : 1 < n) :
+  |Meeting.Four.green n n n + Real.log 2 / Real.pi| ≤ Meeting.Three.antiC / √↑n
+Meeting.Three.stationary_ratio :
+  Filter.Tendsto (fun n => Meeting.Three.stationaryMean n / Real.log ↑n) Filter.atTop (nhds (1 / Real.pi))
+Meeting.Three.corner_ratio :
+  Filter.Tendsto (fun n => Meeting.Three.cornerMean n / Real.log ↑n) Filter.atTop (nhds (1 / Real.pi))
+Meeting.Three.gap_limit : Filter.Tendsto Meeting.Three.gap Filter.atTop (nhds (2 * Real.log 2 / Real.pi))
+Meeting.Three.conditional_rate (ey : Meeting.Three.squareEstimate) :
+  ∃ C,
+    0 < C ∧
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        |Meeting.Three.stationaryMean n - (Real.log ↑n / Real.pi + Meeting.Three.cR)| ≤ C / Real.log ↑n ∧
+          |Meeting.Three.cornerMean n - (Real.log ↑n / Real.pi + Meeting.Three.cR + 2 * Real.log 2 / Real.pi)| ≤
+            C / Real.log ↑n
+
+VarQ.lean  2f259ddcd70e6c0938766771ca36eff792288468727df06161fe8771a7ab3fe0
+'Meeting.Six.Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OriginDef.lean  0553568aecfa121c5bd7133be8298b0f6c61942157dc152d2bac8355dde8f509
+'Meeting.Three.errCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.subCell' does not depend on any axioms
+
+OriginConverge.lean  f6f324808ffaa398fbe937cf7957cf25818f202d654b3d1506a4626a8f627a60
+'Meeting.Three.refine_limit_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.refine_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ScalarRatio.lean  08bb262a929c62b6aca2320434cc1f7f318a73f79b211d401b4abf5d645e898f
+'Meeting.Seven.denominator_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Seven.quotient_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Seven.amplitude_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VarRayleigh.lean  4f81ac00f5e7fde9c7ea4ed6c99fe305db9f688eeee348ac3676134ffd2fbe22
+'Meeting.Six.IsRadius.complex_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.IsRadius.real_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.Rayleigh.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.Rayleigh.eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.Rayleigh.perron_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Basics.lean  0cc0fbcc025d7238e2489965791801df0f94407022204f7312e58d5729ebc47e
+'Meeting.Six.ks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.kdom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.kmix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.ksmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Refine.lean  8ac718c061bf41ab9bda740b493847c906822860a6676c95df26e18bb885ff02
+'Meeting.Three.refine_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.near_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OriginCell.lean  3833e437556c0dffacbf30776b3e173d564052f703e90c0076007aa06e26b6f3
+'Meeting.Three.cell_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ScalarPower.lean  7264f6786c4c3fc1638ff82149148765f18849bebfc4273da30fb0fa8872f60c
+'Meeting.Seven.floor_log_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Seven.log_power_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Regular.lean  c51c4502816a3fbc6605efaeadfbffc31b512d611a0dd63a5ff6a6939e03f1c5
+'Meeting.Three.local_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.regular_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.regular_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Scalar.lean  e367f29d9e5bcbb28ddbed9d0a5a5989478206b3e08e1552e5b999169befef6c
+'Meeting.Seven.power_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Seven.principal_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Seven.block_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ScalarRec.lean  bf8f3fbedc0b7bd9d06dec6e581cb7dcfa75497d5b50a796547fa6d1f4c9e3a9
+'Meeting.Seven.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OriginSeries.lean  e276c4e0bc28fcf9950d37ed0b72c6dce6079d78b36c50cff245562ccadde205
+'Meeting.Three.shell_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.corrected_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.rim_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.series_green' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Three.series_means' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VarLaw.lean  d5bbf9e707ee166031ddb4f5eb7f225ccafdb0b592dbc4012aeaee18e47df44c
+'Meeting.Six.e_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.e_cornerMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.J_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.J_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.last_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.point_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.reward_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.reward_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.e_reward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.J_reward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.e_poisson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.J_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.J_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.e_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.J_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.e_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ScalarLeading.lean  e02b82708c0ccc753f68de4addcd01df8125b52877750a40720f62c3bff7f13a
+'Meeting.Seven.leading_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VarBound.lean  88196e55c3f08cf2751069cbfa1e60e24aff4343492022418588af7a8fea950f
+'Meeting.Six.J_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.J_trace_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.e_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.e_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VarTail.lean  f817e237f83fe279b23d216cb4ba1f6fb46dac35fc79a130f439d544d2052ec3
+'Meeting.Six.live_iter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.survival_iter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.survival_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.e_act_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.joint_iter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.joint_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.firstTest_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.joint_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.joint_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Loss.lean  747228ca09e4135e7269270a8b631f2b49b53bcbba951167d4b6bafab97943d6
+'Meeting.Six.e_iter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VarPerron.lean  9cf1797929b708e55e541ca7f65b74f8fd918d027c695e2739f424f8d04b7cdf
+'Meeting.Six.Q_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.e_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.perron_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.perron' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Block.lean  48f7c5a243ac812b6700db060372323355883f1e0d0c792e932a2ba6799f794d
+'Meeting.Six.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.unmix' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VarFold.lean  73040b612767a6b79697353f99130a71a3676c52cf2ab885428cd55ab942368a
+'Meeting.Six.gridQ_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.Folding.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.Folding.fiber_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.Folding.intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.Folding.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.Folding.push_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PlaceJoint.lean  a5fca493c09072c536b87038436a889cc3c0605007122ffa758bd4d0bd065ea6
+'Meeting.Six.jointAt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.jointAt_iter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.contact_indicator_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.arrival_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.firstTest_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.joint_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.joint_smooth_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.joint_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.smooth_survival' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Smooth.lean  b2b95afed047dbc85e2d3aab5f0bfe6c927f81eaba3eef7efa74cd34c5a579fd
+'Meeting.Six.compare_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.smooth_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VarGrid.lean  67cbb238beaf184510368d766cd71f3a17452f2b5a0e09cd32b78421bb42ef93
+'Meeting.Six.IsRadius.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.stationary_mean_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.radius_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.grid_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.grid_perron' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.grid_radius_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PlaceFactor.lean  f51f910461888185bfba0b98630c8f195a4dacc9e97a3a53aff0dbef3b48f2d4
+'Meeting.Six.joint_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WalkRec.lean  53f6a926b94b40a5b6566afb0914d609e7e0768562bc62525cfa56db68937331
+'Meeting.Six.s_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.s_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.walk_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Radius.lean  988af2bc64a1e13820f988fccd84c60e86ffed934280b804ec345365793f91ed
+'Meeting.Six.eval_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.eval_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.eig_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.mode_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+GridPositive.lean  a653b6bc5b16664f8496837e8e242eb7a0bd96b3092c0c55877fe8c82e5fee28
+'Meeting.Six.grid_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.grid_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PlaceLimit.lean  9d49535e389beea4db654c2d91446e9acc1d77c2b4d46cecfd481bfeeb58ff90
+'Meeting.Six.joint_factor_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.joint_factor_from_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.joint_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Scale.lean  ca670585bad3ce6b8a1c52f3c2708e190cea7bff1ef4083f5046b63405b547b5
+'Meeting.Six.m_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.e_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.gap_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.small_V' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PlaceRate.lean  9bc66e25efcbe2dc9f27a1810dce90a4ae69e2ff33182aacd6747467dcc76a08
+'Meeting.Six.joint_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.joint_rate_of_survival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.jointAt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.joint_rate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Spectral.lean  af06e956df80afef1b6ad7a43c29e487e5dd916aaf6c2ec7259cf159df30d2da
+'Meeting.Six.root_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.root_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.radius_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Survival.lean  a310f0b6ab44ba7f15543e77803f80e2d7d4c7c316f26c6729080cac40d2ca13
+'Meeting.Six.survival_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.survival_leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.abstract_survival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.survival_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Lower.lean  1c7799cea77e7b8a30e05a23a40cf441b4fc5716806cac43d6065c9511243f03
+'Meeting.Six.top_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.row_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ExactRows.lean  257387bba586ec8ecb6eeacdde48acf42d2a6870f41a81d3438510f70c3ce384
+'Meeting.Six.iter_live_folded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.pull_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.grid_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.perron_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FixedLimit.lean  1fd7bad4b9bc50bb7aedcf3e32c7a09bdac5289ceb705a10f4b808fa05b1a8b3
+'Meeting.Six.fixed_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.fixed_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.fixed_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PlaceProfile.lean  2eb4da59df69f5bdb96cb12ead99ad5f559695f03ef04048597e9d58e7122f0b
+'Meeting.Six.joint_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.joint_profile_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ExactMean.lean  086f50cd9e5d55197fe5c9c90ba5a4d00a4639fb751b4e664dde5cf488798d73
+'Meeting.Six.S_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.S_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.S_two_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.S_two_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.S_two_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.E0_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+JointMass.lean  8fe8ca3a3933b52d58561ac816292f49bef160d31d2d8d428199914d667630a8
+'Meeting.Box.tail_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Box.tail_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Box.tail_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ExactOne.lean  ff786228b437f1b7829d0c9ba8e0dedf52485149395cc7182fb6a5830e468c6c
+'Meeting.Six.grid_one_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.grid_one_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.live_one_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.S_one_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.E0_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.root_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BoxTail.lean  35cb0eca5ff88b7c1e630b1db0a45293cd54ae9a43b5112e6b468497be4663ff
+'Meeting.Box.rectangle_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ExactRadius.lean  be79203712af86fe5a29f9d0c565d41f934f29a7325141aee29951adf5c622af
+'Meeting.Six.grid_two_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.grid_two_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.grid_two_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.root_two_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.root_two_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Six.root_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Results.lean  210a4723b5610a27783ca7e18b4ca25cc532b678ff33f5ce5a57e2d052343354
+'Meeting.Result.mean_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Result.intercept_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Result.intrinsic_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Result.joint_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Result.gamma_identification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Result.named_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FixedGrid.lean  2d53449b61e71f1033b2cd675d6d84181ebbcf16d63309f8d027309dad17528d
+'Meeting.Six.fixed_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+JointCDF.lean  8fc7faa10fea06e93ce299b7fec98304340b166cfd414bbdeabfccc0d88020ce
+def Meeting.Box.jointCDF : ℝ → ℝ → ℝ → ℕ → ℝ :=
+fun u a b n =>
+  if hn : 0 < n then if 0 ≤ u then ∑ k ∈ range (clock u n + 1), firstTest hn (corner hn) (eval (rect a b)) k else 0
+  else 0
+Meeting.Box.joint_cdf_limit (u a b : ℝ) : Tendsto (jointCDF u a b) atTop (𝓝 (exponentialCDF u * cap a * cap b))
+'Meeting.Box.scaled_tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Box.joint_cdf_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Identify.lean  3de01672db7af4d5741b703a7d8b4a930beb1f1384725d7c138d027afb54b7a0
+'Meeting.Result.trace_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Result.identified_on_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Result.main_on_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ReflectedWalk.lean  7260be6216121fda5899f556adeeaedee7f60be054b39cd5346f6d5a3b6558d3
+def Meeting.Result.Main : ℝ → Prop :=
+fun c =>
+  (∃ C,
+      0 < C ∧
+        ∀ᶠ (n : ℕ) in atTop,
+          |normalizedD n - (log ↑n / π + c)| ≤ C / log ↑n ∧
+            |cornerMean n - (log ↑n / π + c + 2 * log 2 / π)| ≤ C / log ↑n) ∧
+    ∀ (u : ℝ),
+      0 < u →
+        ∃ C,
+          0 < C ∧
+            ∀ᶠ (n : ℕ) in atTop,
+              |Six.S n (clock u n) - rexp (-u) * (1 + (2 * log 2 + π * c * u) / log ↑n)| ≤ C / log ↑n ^ 2
+def Meeting.Result.intercept : ℝ :=
+limUnder atTop fun n => stationaryMean n - log ↑n / π
+def Meeting.Three.squareEstimate : Prop :=
+∃ B, 0 ≤ B ∧ ∀ᶠ (n : ℕ) in atTop, |squareTrace n - side n ^ 2 * latticeMain n| ≤ B
+def Meeting.Three.cR : ℝ :=
+1 / 3 + (eulerMascheroniConstant + log (8 * √(2 * π) / Gamma (1 / 4) ^ 2)) / π
+Meeting.Result.paper :
+  Main intercept ∧
+    (∀ (u : ℝ),
+        0 ≤ u →
+          ∃ C,
+            0 < C ∧
+              ∀ᶠ (n : ℕ) in atTop,
+                ∀ (f : ℝ → ℝ → ℝ), Lip f → Bounded f → |testedTail u f n - rexp (-u) * integral f| ≤ C / log ↑n) ∧
+      (∀ (u a b : ℝ), Tendsto (Box.jointCDF u a b) atTop (𝓝 (Box.exponentialCDF u * Box.cap a * Box.cap b))) ∧
+        (∀ (n : ℕ), 0 < n → IsRadius gridQ (root n) ∧ 0 < root n ∧ root n < 1) ∧
+          ∀ (n : ℕ),
+            0 < n →
+              ∀ (p : GridLive n) (l : ℕ),
+                ∃ a, 0 < a ∧ Tendsto (fun k => iter gridQ (fun x => 1) (2 * k + l) p / root n ^ (2 * k + l)) atTop (𝓝 a)
+Meeting.Result.named_main (ey : squareEstimate) : Main cR
+Meeting.Result.main_on_subsequence {s : ℕ → ℕ} (hs : Tendsto s atTop atTop)
+  (h : Tendsto (traceRemainder ∘ s) atTop (𝓝 0)) : Main cR
+Meeting.Result.joint_limit {u : ℝ} (hu : 0 ≤ u) {f : ℝ → ℝ → ℝ} (hf : Lip f) (hb : Bounded f) :
+  Tendsto (testedTail u f) atTop (𝓝 (rexp (-u) * integral f))
+Meeting.Box.joint_cdf_limit (u a b : ℝ) :
+  Tendsto (Box.jointCDF u a b) atTop (𝓝 (Box.exponentialCDF u * Box.cap a * Box.cap b))
+Meeting.Box.scaled_tick {n : ℕ} (hn : 1 < n) (k : ℕ) (u : ℝ) :
+  0 ≤ u ∧ k ∈ Finset.range (clock u n + 1) ↔ π * ↑k / (↑n ^ 2 * log ↑n) ≤ u
+Meeting.Six.fixed_grid {n : ℕ} (hn : 0 < n) (p : GridLive n) (l : ℕ) :
+  ∃ c, 0 < c ∧ Tendsto (fun k => iter gridQ (fun x => 1) (2 * k + l) p / root n ^ (2 * k + l)) atTop (𝓝 c)
+Meeting.Six.E0_one : E0 1 = 2
+Meeting.Six.E0_two : E0 2 = 736 / 151
+Meeting.Six.root_one : root 1 = 1 / 2
+Meeting.Six.root_two : root 2 = √((9 + 2 * √19) / 32)
+'Meeting.Result.paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Result.named_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meeting.Result.main_on_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OMABridge.lean  a564b5868f02eab1f97030eefda878b72f188425a92eb4ebb3db07cd104117da
+OMA.S_mo_281364.fixed_decay (r : ℕ) :
+  ∃ lam,
+    0 < lam ∧
+      lam < 1 ∧
+        IsRadius gridQ lam ∧
+          ∀ (a b : Cell r),
+            a ≠ b →
+              (↑a.1 + ↑a.2 + ↑b.1 + ↑b.2) % 2 = 0 →
+                ∀ (j : ℕ), ∃ c, 0 < c ∧ Tendsto (fun k => ↑(survive (2 * k + j) a b) / lam ^ (2 * k + j)) atTop (𝓝 c)
+OMA.S_mo_281364.corners_decay (r : ℕ) :
+  ∃ lam,
+    0 < lam ∧
+      lam < 1 ∧
+        ∀ (j : ℕ),
+          ∃ c, 0 < c ∧ Tendsto (fun k => ↑(survive (2 * k + j) (low r) (high r)) / lam ^ (2 * k + j)) atTop (𝓝 c)
+OMA.S_mo_281364.growing_decay {u : ℝ} (hu : 0 < u) :
+  ∃ C,
+    0 < C ∧
+      ∀ᶠ (r : ℕ) in atTop,
+        |↑(survive (clock u (r + 1)) (low r) (high r)) -
+              Real.exp (-u) * (1 + (2 * Real.log 2 + Real.pi * Meeting.Result.intercept * u) / Real.log ↑(r + 1))| ≤
+          C / Real.log ↑(r + 1) ^ 2
+'OMA.S_mo_281364.from_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_281364.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_281364.fixed_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_281364.corners_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_281364.growing_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_281364.move_eq' depends on axioms: [propext, Quot.sound]
+'OMA.S_mo_281364.survival_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS  122 modules, 505 axiom reports

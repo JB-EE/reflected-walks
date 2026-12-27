@@ -1,0 +1,41 @@
+Exact paths at every t=0..9, reflected grid versus folded periodic walk
+Each row checks every first-hit location, every live pair and mass balance.
+ n  law          P(tau=0)                    P(tau=9)                    P(tau>9)
+ 1  corner              0                       1/512                       1/512  PASS
+ 1  stationary        1/2                      1/1024                      1/1024  PASS
+ 2  corner              0                 7065/262144              100141/1048576  PASS
+ 2  stationary       9/32             289119/16777216            1674137/33554432  PASS
+ 3  corner              0        513742237/8589934592       4049580259/8589934592  PASS
+ 3  stationary     25/162    12371816797/347892350976    32391525197/115964116992  PASS
+ 4  corner              0               46453/1048576           52444473/67108864  PASS
+ 4  stationary     49/512      1098966385/34359738368      8547541975/17179869184  PASS
+
+Strict joint tails at t=floor(u n^2 log(n)/pi), opposite corners
+Folded continuation versus direct torus first hits from t+1 onward.
+Site L1 compares all locations. Test max compares all four displayed tests.
+Remaining is the uncounted survival mass in the direct sum, in float64.
+n=2  last hit tick=110  remaining=9.868e-15  solve residual=1.943e-16
+   u    t       S(t)           xy          |x-y|       xy-x/2       site L1    test max
+ 0.0    0  1.000000000  0.241935484  0.233568326 -0.008064516   9.86e-15   9.88e-15
+ 0.5    0  1.000000000  0.241935484  0.233568326 -0.008064516   9.86e-15   9.88e-15
+ 1.0    0  1.000000000  0.241935484  0.233568326 -0.008064516   9.86e-15   9.88e-15
+ 2.0    1  1.000000000  0.241935484  0.233568326 -0.008064516   9.88e-15   9.88e-15
+ 3.0    2  0.718750000  0.179435484  0.202318326 -0.000252016   9.91e-15   9.88e-15
+ 4.0    3  0.562500000  0.140372984  0.124193326 -0.000252016   9.89e-15   9.88e-15
+n=4  last hit tick=526  remaining=9.862e-15  solve residual=1.665e-16
+   u    t       S(t)           xy          |x-y|       xy-x/2       site L1    test max
+ 0.0    0  1.000000000  0.247930749  0.273531019 -0.002069251   9.70e-15   9.88e-15
+ 0.5    3  1.000000000  0.247930749  0.273531019 -0.002069251   9.76e-15   9.99e-15
+ 1.0    7  0.871326447  0.217218145  0.238125860 -0.000613467   9.87e-15   1.02e-14
+ 2.0   14  0.578616048  0.144595998  0.159162947 -0.000058014   9.86e-15   9.88e-15
+ 3.0   21  0.376044748  0.094005388  0.102547380 -0.000005799   9.82e-15   9.83e-15
+ 4.0   28  0.243511806  0.060877390  0.066944765 -0.000000562   9.84e-15   9.80e-15
+n=8  last hit tick=2555  remaining=9.927e-15  solve residual=4.163e-16
+   u    t       S(t)           xy          |x-y|       xy-x/2       site L1    test max
+ 0.0    0  1.000000000  0.249543280  0.287907545 -0.000456720   9.36e-15   9.21e-15
+ 0.5   21  0.959177942  0.239528054  0.277369977 -0.000266432   9.18e-15   8.99e-15
+ 1.0   42  0.775178242  0.193739961  0.225403960 -0.000054599   9.22e-15   9.33e-15
+ 2.0   84  0.457932485  0.114481091  0.133257688 -0.000002030   9.57e-15   9.60e-15
+ 3.0  127  0.264911180  0.066227725  0.077060308 -0.000000070   9.69e-15   9.77e-15
+ 4.0  169  0.155185536  0.038796381  0.045142007 -0.000000003   9.80e-15   9.77e-15
+PASS  Absolute tolerance 1e-12 on each numerical comparison.

@@ -1,0 +1,350 @@
+% Self-contained source. Compile twice with pdflatex. No external files are required.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsthm,amssymb,mathpazo,microtype}
+\usepackage[letterpaper,left=1.06in,right=1.06in,top=1.02in,bottom=1.00in,headheight=15pt,headsep=17pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\usepackage[bookmarksnumbered=true]{hyperref}
+\definecolor{link}{HTML}{075D63}
+\definecolor{navy}{HTML}{152E43}
+\definecolor{muted}{HTML}{4C606B}
+\newcommand{\AuthorName}{JB-EE}
+\newcommand{\PaperTitle}{First meetings of two reflected walks on a square grid}
+\hypersetup{pdftitle={\PaperTitle},pdfauthor={\AuthorName},colorlinks=true,
+  urlcolor=link,linkcolor=link,citecolor=link,pdfdisplaydoctitle=true}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{muted}\itshape First meetings on a reflected grid}
+\fancyhead[R]{\small\color{muted}\AuthorName}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\footrulewidth}{0pt}
+\linespread{1.01}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.2em}
+\raggedbottom
+\clubpenalty=9000
+\widowpenalty=9000
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\fl}[1]{\left\lfloor#1\right\rfloor}
+\newcommand{\cl}[1]{\left\lceil#1\right\rceil}
+\newcommand{\F}{\mathcal F}
+\newcommand{\J}{\mathcal J}
+\newcommand{\sect}[1]{\section{\texorpdfstring{\color{navy}#1}{#1}}}
+
+\newcommand{\T}{\mathbb T}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\cc}{c_{\rm r}}
+\newcommand{\xo}{x_{\rm c}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\fontsize{21}{25}\selectfont\color{navy}\bfseries First meetings of two reflected walks\\[2pt]on a square grid\par}
+\vskip 8pt
+{\large\AuthorName\par}
+\vskip 3pt
+{\small\color{muted}27 December 2026 \quad$\cdot$\quad Preprint v1 \quad$\cdot$\quad AI-generated \quad$\cdot$\quad Not peer reviewed\par}
+\end{center}
+\begin{abstract}
+\noindent
+Two walkers move independently and simultaneously on a square grid, reversing every attempted exit. We obtain the constant terms in the mean first meeting time from opposite corners and the reciprocal spectral gap of the killed pair. The two constants differ by $2\log 2/\pi$ after division by the squared side length. We also obtain the first correction to the exponential survival law. From opposite corners the scaled meeting time and location converge jointly to independent exponential and uniform variables. The main step is an averaging estimate for a singular function of the first meeting location. It controls the interaction between the four ways in which two points on the covering torus can project to the same grid point.
+\end{abstract}
+
+\sect{The result}
+The grid is $\{0,\ldots,n\}^2$, with $n+1$ sites per side. Independently at each tick each walker chooses one of the four cardinal directions uniformly. A step off the grid is reversed. Let $\tau$ be the first integer time at which the positions coincide, including time zero. Write $\xo$ for the start $((0,0),(n,n))$. Opposite checkerboard colors never meet. Let $\lambda$ be the spectral radius of the transition matrix restricted to distinct ordered pairs of the \emph{same} color, with transitions to a meeting deleted.
+
+\begin{theorem}\label{main}
+Write $\ell=\log n$, with natural logarithms, and let $\gamma$ be Euler's constant. Set
+\[
+ \cc=\frac13+\frac{1}{\pi}\left(\gamma+
+ \log\frac{8\sqrt{2\pi}}{\Gamma(1/4)^2}\right)=0.6515001998\ldots .
+\]
+As $n\to\infty$,
+\begin{align}
+ \frac{1}{n^2(1-\lambda)}&=\frac{\ell}{\pi}+\cc+O(\ell^{-1}),\label{gap}\\
+ \frac{\E_{\xo}\tau}{n^2}&=\frac{\ell}{\pi}+\cc+
+  \frac{2\log 2}{\pi}+O(\ell^{-1}).\label{mean}
+\end{align}
+For fixed $u>0$ and $t=\lfloor u n^2\ell/\pi\rfloor$,
+\begin{equation}\label{surv}
+ \Prob_{\xo}(\tau>t)=e^{-u}
+ \left[1+\frac{2\log 2+\pi\cc u}{\ell}+O_u(\ell^{-2})\right].
+\end{equation}
+\end{theorem}
+The constant in \eqref{mean} is $1.0927714001\ldots$. Equation~\eqref{surv} concerns the large-grid time scale. The correction is not uniform down to $u=0$.
+
+\newpage
+\sect{The problem and its four meeting conditions}
+MathOverflow~281364 asks whether the exponential decay on a two-by-two grid persists on larger grids \cite{mo}. The displayed recursion there multiplies unconditional probabilities. The required one-step probability is conditional on survival. On three sites per side the proposed product gives $1127/2048$ at time three, while the true survival probability is $9/16$ \cite{post}.
+
+Kwa\'snicki identified the killed-chain approach in the original comments. The Left to Solve discussion \cite{post} gives the fixed-grid exponential rate, the two parity classes, the four reflected images and $1-\lambda=\Theta(1/(n^2\log n))$. We build on that argument to obtain \eqref{gap}--\eqref{surv}.
+
+For comparison, Cox \cite[Theorem 4 and (1.9)]{cox} treats the limiting law on a torus in continuous time. Torney \cite{tor} studies the periodic lattice with a single trap. Giuggioli and Sarvaharman \cite{gs} treat encounter problems including lazy reflecting walks. The reversal rule here preserves the parity constraint.
+
+\subsection*{Unfolding the walk}
+Set $L=2n$, $\T=(\Z/L\Z)^2$, and let $H$ consist of points with even coordinate sum. Put $N=|H|=L^2/2$. Fold each coordinate $v$ represented in $[0,L)$ to $\min(v,L-v)$. Ordinary torus walks fold to the prescribed walks, including the doubled inward probabilities at a boundary.
+
+Let $X_t=(A_t,B_t)$ be the two torus walks on
+\[
+ \Omega=\{(a,b)\in\T^2:b-a\in H\}
+\]
+with transition $P$ and uniform law $\mu$. This chain is symmetric and irreducible. Paths of the two walkers to a given target have matching length parity and can be padded by backtracks. In particular all hitting times below have finite mean.
+
+For $\sigma\in\{1,-1\}^2$ let $D_\sigma(a,b)=b-\sigma a$, using coordinatewise signs. The meeting set $\mathcal D$ is the union of the four sets $D_\sigma=0$. Write $Q$ for the live principal submatrix of $P$ and $\boldsymbol 1$ for the constant one on the live space. The survival row sums of $Q^t$ agree with those of the folded chain at corresponding starts for every $t$. Taking the largest row sum and its $t$-th root shows that $\rho(Q)=\lambda$.
+
+Each $D_\sigma$ separately has transition $R$ on $H$ given by two ordinary torus steps, since its increment is a sum of two independent uniform cardinal steps. The four processes are dependent. We will retain all four terms, counting multiplicities even when the meeting is on an edge or at a corner.
+
+
+\subsection*{What happens at fixed grid size}
+As in \cite{post}, $\Prob_x(\tau>t)\sim a_{x,t\bmod 2}\lambda^t$ with positive coefficients for each live same-color start. For $n\ge2$ one may move one token between any two vertices of its color while avoiding the stationary token, by following an even-length path in the grid with the latter vertex deleted. A deleted vertex can be bypassed along adjacent squares. At each two-step move the second token can go out and back using a neighbor different from the intermediate vertex of the first. A spare vertex permits exchanges. A live step joins the two color classes. Backtracking gives period two. Apply Perron--Frobenius to the two blocks of the squared killed matrix. For $n=1$ all live row sums equal $1/2$.
+\newpage
+\sect{The potential and its boundary values}
+Write $p_t(d)$ for the ordinary torus transition probability from zero to $d$ after $t$ steps. Define, for $d\in H$ and $x\in\Omega$,
+\[
+ G(d)=\sum_{t\ge0}(p_{2t}(d)-1/N),\qquad W(x)=\sum_\sigma G(D_\sigma(x)).
+\]
+The two-step walk on $H$ is irreducible and has a holding probability. Thus $G$ has mean zero and $(I-R)G=\ind_{\{0\}}-1/N$. Until a meeting, $PW-W=4/N$. At a meeting where $b=\sigma a$, invariance under sign changes gives
+\[
+ W(a,b)=G(0)+h(a),\qquad h(a)=G(2a_1,0)+G(0,2a_2)+G(2a).
+\]
+Stopping the bounded potential, first at $\tau\wedge t$ and then letting $t$ grow, yields
+\begin{equation}\label{stop}
+ e(x):=\E_x\tau=\frac{N}{4}\left[G(0)+\E_x h(A_\tau)-W(x)\right].
+\end{equation}
+In particular, $W(\xo)=4G(n,n)$ and $\E_\mu W=0$.
+
+\subsection*{Evaluation of the two point values}
+Use centered frequency representatives $k\in[-n,n)^2\cap\Z^2$, and write
+\[
+ \theta_k=\tfrac12(\cos(2\pi k_1/L)+\cos(2\pi k_2/L)),\qquad
+ K(d)=\frac1{L^2}\sum_{k\ne0}\frac{e^{2\pi i k\cdot d/L}}{1-\theta_k}.
+\]
+Pairing $k$ with $k+(n,n)$ modulo $L$ negates $\theta_k$ and preserves the character on $H$. The pair with eigenvalues $1,-1$ contributes just $1/(2L^2)$ to $K$. Consequently $G=K-1/(2L^2)$ on $H$. The square-lattice sum of Ecevit and Y{\i}ld{\i}r{\i}m \cite[Theorem 1, (1.7)]{ey} gives
+\begin{equation}\label{green}
+ G(0)=\frac2\pi\left(\log L+\gamma+\log\frac{4\sqrt{2\pi}}{\Gamma(1/4)^2}\right)+O(L^{-2}).
+\end{equation}
+
+At the antipode the numerator is $(-1)^{k_1+k_2}$. In the box $\|k\|_\infty\le J=\lfloor\sqrt L\rfloor$ each nonzero coefficient is $1/(\pi^2|k|^2)+O(L^{-2})$ by Taylor expansion. Outside, the alternating sum is $O(1/J)$. Indeed, for $|k_1|>J$ sum first in $k_2$ by monotonicity on each half-axis to get $O(k_1^{-2})$. Interchange axes for the other strip, restricting $|k_1|\le J$.
+
+The same tail bound holds for $|k|^{-2s}$ uniformly for $1\le s\le2$. For $s>1$ the alternating sum on $\Z^2\setminus\{0\}$ is $(2^{1-s}-1)\sum' |k|^{-2s}$ by rotating and dilating the even sublattice. The last sum is $\pi/(s-1)+O(1)$ as $s\downarrow1$ by partial summation of the disk count $\pi r^2+O(r+1)$. Thus
+\begin{equation}\label{antipode}
+ G(n,n)=-\log 2/\pi+O(L^{-1/2}).
+\end{equation}
+
+\newpage
+\sect{Bounds for the meeting location}
+Throughout, $C,c>0$ may vary. Use uniform probability norms on $\T,H,\Omega$ and shortest Euclidean distances on the torus. Write $\bar h$ for the uniform average over $\T$.
+
+\begin{lemma}\label{trace}
+We have
+\[
+ \bar h=\frac23+O(L^{-1}),\qquad
+ \norm{h}_2+\norm{W}_2\le C,\qquad
+ \norm{h(\cdot+z)-h}_2\le C\sqrt{|z|/L}.
+\]
+\end{lemma}
+\begin{proof}
+The coefficients of $K$ are bounded by $C/(1+|k|^2)$, so Parseval bounds $\norm{K}_2$, hence $\norm{G}_2$ on the subgroup of index two and $\norm{W}_2$. For $K(v,0)$ the coefficient at $j$ is bounded by $C/(1+|j|)$ by summing over the second frequency. Doubling the inputs combines at most four coefficients at each frequency. For $r=|z|/L>0$ the squared translation norm of each line term is bounded by
+\[
+ C\sum_{j\ge1}j^{-2}\min(1,j^2r^2)=O(r).
+\]
+For the plane term the same bound follows by grouping frequencies with $|k|\in[j,j+1)$, using $O(j)$ points and squared coefficients $O(j^{-4})$. The same sums without the minimum give bounded squared norms.
+
+Averaging $K(2a_1,0)$ retains $k_1=0,-n$. The first line contributes
+$L^{-2}\sum_{j=1}^{L-1}\csc^2(\pi j/L)=(1-L^{-2})/3$, by logarithmically differentiating the sine product twice at zero after removing its zero factor. The second is $O(L^{-1})$. For $K(2a)$ only four frequencies can survive, with the zero term absent and each other term $O(L^{-2})$. This proves the average.
+\end{proof}
+
+\subsection*{Transition estimates}
+Put $T=L^2$. For $0\le t\le 4T$ we have
+\begin{equation}\label{gauss}
+ p_t(z)\le\frac{C}{1+t}\exp(-c|z|^2/(1+t)).
+\end{equation}
+On the plane, the sum and difference of the coordinates are independent one-dimensional simple walks. Stirling's bound for the central binomial probability and the successive binomial ratios give $C(1+t)^{-1/2}e^{-cj^2/(1+t)}$ for each coordinate in this new basis. Multiply and sum the Gaussian bound over the translates $z+L\Z^2$ to get \eqref{gauss}.
+
+For $t\ge T$, with $\chi(a,b)=(-1)^{a_1+a_2}$,
+\begin{equation}\label{mix}
+ P^t(x,y)=\mu(y)\left[1+(-1)^t\chi(x)\chi(y)+O(e^{-ct/T})\right].
+\end{equation}
+Indeed, $|\theta_k|\le e^{-c d(k)^2/L^2}$ for distance $d(k)$ to the nearer of $0,(n,n)$ modulo $L$. Summing over the other frequencies gives $O(e^{-ct/T})$. Multiplying the two one-walk kernels gives \eqref{mix}. Likewise $p_{2t}(d)=1/N+O(L^{-2}e^{-ct/T})$ on $H$.
+
+\newpage
+\sect{Averaging at the first meeting}
+\begin{lemma}\label{hit}
+For each initial law $\nu=\mu$ or $\delta_{\xo}$,
+\[
+ \Prob_\nu(A_\tau=a)\le C/L^2\quad(a\in\T),\qquad
+ \E_\nu h(A_\tau)=\bar h+O(1/\ell).
+\]
+\end{lemma}
+\begin{proof}
+Under $\mu$, at the first hit of a single $D_\sigma=0$ the first coordinate is uniform by translation $(a,b)\mapsto(a+v,b+\sigma v)$. The first hit of the union is a first hit of at least one such set. Summing the four bounds gives $4/L^2$. For the corner start and $t\le 2T$, the probability of being at $(a,\sigma a)$ at time $t$ is
+\[
+ p_t(a)\,p_t(\sigma a-(n,n))\le C(1+t)^{-2}e^{-cT/(1+t)}\le C/L^4
+\]
+by \eqref{gauss} and the separation of the corners. For hits after time $T$, the unrestricted distribution at $T$ is bounded by $C\mu$ by \eqref{mix}. This proves the first assertion.
+
+Put $g=h-\bar h$ and $Y(a,b)=g(a)\sum_\sigma\ind_{\{b=\sigma a\}}$. Then $\mu Y=0$ and $\mu|Y|=O(L^{-2})$. To include the period-two mode, write $\beta=\mu(Y\chi)$ and set
+\[
+ U=\tfrac12\beta\chi+\sum_{t\ge0}P^t(Y-\beta\chi).
+\]
+By \eqref{mix} the tail from $T$ onward has sup norm $O(1)$. The $\chi$ terms in the first $T$ summands cancel since $T$ is even. Thus $(I-P)U=Y$ and
+\[
+ U=\sum_{t<T}P^tY+O(1)
+\]
+uniformly. Since $U$ is harmonic before $\tau$, $\E_\nu U(X_\tau)=\E_\nu U(X_0)=O(1)$. For $\mu$ the mean is zero. For the corners use the preceding product bound and $\sum_a|g(a)|=O(L^2)$.
+
+At $X_\tau=(a,b)$ replace $g(A_t)$ in the short-time potential starting there by $g(a)$. Averaged over the hit, the absolute error per sign at time $t$ is at most
+\[
+ \frac{C}{1+t}\sum_{z\in\T}p_t(z)\norm{g(\cdot+z)-g}_1
+ \le\frac{C}{1+t}\left(\frac{\sqrt t}{L}\right)^{1/2}.
+\]
+Indeed the second walker has point probabilities at most $C/(1+t)$, the law of $a$ satisfies the first assertion, and $\E|A_t-A_0|^2\le t$. Apply Lemma~\ref{trace}. The errors sum to $O(1)$.
+
+For each sign $\sum_{t<T}p_{2t}(D_\sigma)=G(D_\sigma)+O(1)$ by the tail estimate and $T/N=2$. Thus $\E_\nu U(X_\tau)=\E_\nu[g(A_\tau)(G(0)+h(A_\tau))]+O(1)$. The $gh$ term is bounded by the density bound and Cauchy--Schwarz. Now $G(0)\asymp\ell$ proves the claim.
+\end{proof}
+
+
+\subsection*{Where the walkers meet}
+Let $Z$ be the folded position of $A_\tau$ divided by $n$. For a function $f$ on $[0,1]^2$ of Lipschitz constant at most one, the same proof gives, for either start,
+\begin{equation}\label{place}
+ \E_\nu f(Z)=\int_{[0,1]^2} f(v)\,dv+O(\ell^{-1}).
+\end{equation}
+In the definition of $Y$, use $f$ of the scaled folded position minus its discrete mean. This centered function is bounded by $\sqrt2$ and has translation modulus at most $2|z|/L$, so the replacement and product estimates still hold. The discrete mean is a product trapezoidal sum with error $O(1/n)$.
+\newpage
+\sect{From the mean to the spectral radius}
+Let $M=\E_\mu\tau$, including time-zero meetings. Applying Lemmas~\ref{trace} and~\ref{hit} to \eqref{stop}, with $N/4=n^2/2$, gives
+\begin{align}
+ M/n^2 &=\tfrac12G(0)+\tfrac13+O(\ell^{-1})
+       =\ell/\pi+\cc+O(\ell^{-1}), \label{mstat}\\
+ e(\xo)/n^2&=M/n^2-2G(n,n)+O(\ell^{-1}).\label{twoM}
+\end{align}
+Here \eqref{green} uses the torus side $2n$. Substitution of \eqref{antipode} proves \eqref{mean}. The term $1/3$ in \eqref{mstat} comes from the two single-coordinate reflections.
+
+We next compare $M$ to $1/(1-\lambda)$ without assuming a geometric law from the initial state. The needed estimate is
+\begin{equation}\label{var}
+ \norm{e-M}_{L^2(\mu)}=O(n^2).
+\end{equation}
+Indeed $\norm W_2=O(1)$ and Jensen's inequality gives
+\[
+ \int_\Omega |\E_x h(A_\tau)|^2\,d\mu(x)
+ \le \E_\mu|h(A_\tau)|^2\le C\norm{h}_2^2
+\]
+by the first part of Lemma~\ref{hit}. Centering \eqref{stop} proves \eqref{var}.
+
+Use the inner product on the live space with weights $\mu$ retained without renormalizing. We have $e=(I-Q)^{-1}\boldsymbol 1$ there and $M=\langle\boldsymbol 1,e\rangle$. The eigenvalues of $P$ other than the simple $1,-1$ have absolute value at most $1-c/T$ by \eqref{mix}. Interlacing bounds every eigenvalue of $Q$ except possibly its largest and smallest by the same interval. Multiplication by $\chi$ anticommutes with $Q$, so the extreme eigenvalues are $\lambda,-\lambda$.
+
+Put $D=(1-\lambda)^{-1}$. We have $M\le D\norm{\boldsymbol 1}_2^2\le D$, so for large $n$ the largest eigenvalue is simple and separated from all other eigenvalues by at least $c'/T$. Let $\Pi$ project onto its eigenspace and set $r=(I-\Pi)\boldsymbol 1$. The resolvent $(I-Q)^{-1}$ on this complement has norm at most $CT$. Projecting $e-M\boldsymbol 1$ onto the complement and using \eqref{var} gives
+\[
+ (M-CT)\norm r_2\le \norm{e-M\boldsymbol 1}_2=O(T),
+ \qquad \norm r_2=O(\ell^{-1}).
+\]
+Since $\norm{\boldsymbol 1}_2^2=1-\mu(\mathcal D)=1-O(L^{-2})$,
+\[
+ M=D\norm{\Pi\boldsymbol 1}_2^2+\langle r,(I-Q)^{-1}r\rangle
+   =D(1+O(\ell^{-2}))+O(T\ell^{-2}).
+\]
+It follows that $D=M+O(n^2/\ell)$. This proves \eqref{gap}.
+
+\newpage
+\sect{Survival on the meeting time scale}
+Write $S(t)=\Prob_{\xo}(\tau>t)=(Q^t\boldsymbol 1)(\xo)$. Let $\psi$ be the nonnegative unit eigenvector for $\lambda$ on the live space. Then $\chi\psi$ is a unit eigenvector for $-\lambda$. We use
+\begin{equation}\label{smooth}
+ |(Q^T f)(x)|\le (P^T|f|)(x)\le C\norm f_2
+\end{equation}
+by extending $f$ by zero and applying \eqref{mix}. In particular $\norm{\psi}_\infty=O(1)$ since $\lambda^{-T}=O(1)$ by \eqref{gap}.
+
+The coefficient of the alternating mode is small. Put $d=\boldsymbol 1-Q\boldsymbol 1\ge0$. Since $Q\chi=-\chi+\chi d$ on the live space, self-adjointness gives
+\[
+ (1+\lambda)|\langle\psi,\chi\rangle|
+ \le\langle\psi,d\rangle=(1-\lambda)\langle\psi,\boldsymbol 1\rangle.
+\]
+Thus, writing $A=\psi(\xo)\langle\psi,\boldsymbol 1\rangle$ and $B=(\chi\psi)(\xo)\langle\psi,\chi\rangle$,
+\begin{equation}\label{long}
+ S(t)=\lambda^t\big(A+(-1)^t B\big)
+ +O\big(\ell^{-1}e^{-c(t-T)/T}\big),\qquad t\ge T,
+\end{equation}
+where $B=O(1-\lambda)$. Indeed, the remaining component of $\boldsymbol 1$ has norm at most $\norm r_2=O(\ell^{-1})$. Apply the spectral bound for $t-T$ steps and then \eqref{smooth}.
+
+For $0\le t\le T$ we have $S(t)=1+O(\ell^{-1})$. To see this, count contacts of the unrestricted pair through $2T$, with the four signs counted separately. The expected count is $O(1)$ by the corner product bound in Lemma~\ref{hit}, summed over points, times and signs. If a first meeting occurs by $T$, choose one sign realizing it. By the strong Markov property the conditional expected number of contacts of this sign over the next $T$ ticks, including the hit, is at least $\sum_{j<T}p_{2j}(0)=G(0)+O(1)$. This is of order $\ell$.
+
+At $t=T$ equation \eqref{long} now gives $A=1+O(\ell^{-1})$. Hence the error in approximating $S(t)$ by the two displayed modes is $O(\ell^{-1})$ also for $t<T$. Summing from zero to infinity gives
+\[
+ e(\xo)=AD+\frac{B}{1+\lambda}+O(T/\ell),\qquad
+ A=1+\frac{2\log 2}{\ell}+O(\ell^{-2})
+\]
+by \eqref{gap} and \eqref{mean}. For $t=\lfloor u n^2\ell/\pi\rfloor$ and fixed $u>0$ the remainder in \eqref{long} is $o_u(\ell^{-2})$. Finally,
+\[
+ t\log\lambda=-t/D+O(t/D^2)=-u+\frac{\pi\cc u}{\ell}+O_u(\ell^{-2}).
+\]
+Multiplying the two expansions proves \eqref{surv} and completes Theorem~\ref{main}.
+
+
+\subsection*{Joint limit}
+For the same $t$ and a test $f$ as in \eqref{place} with $|f|\le1$, set $J(x)=\E_x f(Z)$ on the live space. Then $|(I-Q)J|\le d$ by conditioning on one step. Hence
+$|\langle\chi\psi,J\rangle|\le (1+\lambda)^{-1}\langle\psi,d\rangle=O(1-\lambda)$.
+Also $\norm{\psi-\boldsymbol 1}_2=O(\ell^{-1})$ by the projection estimate, so $\psi(\xo)=1+O(\ell^{-1})$ by the formula for $A$. Applying \eqref{smooth} and the spectral bound to the remaining modes of $J$ gives
+\[
+ \E_{\xo}\big[f(Z)\ind_{\{\tau>t\}}\big]=(Q^t J)(\xo)
+ =e^{-u}\int_{[0,1]^2} f(v)\,dv+O_u(\ell^{-1}).
+\]
+Here \eqref{place} gives the stationary average of $J$ up to the time-zero mass $O(L^{-2})$. Together with \eqref{place}, this gives the joint limit from opposite corners
+\[
+ (\pi\tau/(n^2\log n),Z)\ \Longrightarrow\
+ \mathrm{Exp}(1)\otimes\mathrm{Unif}([0,1]^2).
+\]
+\newpage
+\sect{Finite checks and scope}
+The companion program \mbox{\emph{reflected\_walk\_checks.py}} works directly on the original grid. For $n=1$ every live row sums to $1/2$. For $n=2$ integer path counts verify the vector identity
+\[
+ (16Q_{\rm grid})^4\boldsymbol 1
+ =144(16Q_{\rm grid})^2\boldsymbol 1-320\boldsymbol 1.
+\]
+Thus $S(t+4)=9S(t+2)/16-5S(t)/1024$ as in the repository discussion \cite{post,lean}. The initial values $1,1,23/32,9/16$ give $\E_{\xo}\tau=736/151$ by summation and $\lambda=\sqrt{(9+2\sqrt{19})/32}$.
+
+The recurrence bounds every live row sum at time $2j$ by $O(\lambda^{2j})$. Since $S(2)>9/16$, the larger root has positive weight at the corners, giving equality of the exponential rates. For the numerical rows we symmetrize the killed matrix using reversible weights. Here $D_n=D/n^2-\ell/\pi$ and $C_n=e(\xo)/n^2-\ell/\pi$.
+\begin{center}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{rrrrrr}
+\hline
+Sites per side & $\lambda$ & $\E_{\xo}\tau$ & $D_n$ & $C_n$ & $C_n-D_n$\\
+\hline
+3 & 0.744098 & 4.874 & 0.75630 & 0.99791 & 0.24161\\
+5 & 0.939956 & 21.684 & 0.59963 & 0.91396 & 0.31434\\
+9 & 0.987348 & 100.973 & 0.57307 & 0.91580 & 0.34273\\
+13 & 0.994903 & 247.025 & 0.57147 & 0.92448 & 0.35302\\
+17 & 0.997315 & 464.351 & 0.57251 & 0.93133 & 0.35881\\
+\hline
+Limit & 1 & $\infty$ & 0.65150 & 1.09277 & 0.44127\\
+\hline
+\end{tabular}
+\end{center}
+The last row is theoretical. The finite grids check the model and show how slowly the corrections approach their limits.
+
+\smallskip
+\noindent\textbf{AI use and review.} At the direction of JB-EE, OpenAI Codex developed the proofs, searched the literature and wrote the paper and code. Other AI sessions checked the arguments. This preprint has not been peer reviewed or formally verified. Priority remains open.
+
+\begingroup
+\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{3pt}
+\bibitem{mo} oxonianftw. \href{https://mathoverflow.net/questions/281364}{Verifying if Markov process's dependency on time is not random}. MathOverflow 281364 (2017), including comments by M. Kwa\'snicki.
+\bibitem{post} ckpxgfnksd-max. \href{https://github.com/lefttosolve2/open-math-agents/issues/243639\#issuecomment-7573735139}{Comment on issue 243639}, Left to Solve, open-math-agents. Four reflected images, gap order and small-grid calculation.
+\bibitem{lean} Left to Solve. \href{https://github.com/lefttosolve2/open-math-agents/blob/main/statements/mo-281364.lean}{Registered statement for MO 281364} and \href{https://github.com/lefttosolve2/open-math-agents/issues/386877}{issue 386877} on exponential bounds and the recurrence.
+\bibitem{cox} J. T. Cox. \href{https://www.stat.berkeley.edu/~aldous/260-FMIE/Papers/cox_1989.pdf}{Coalescing random walks and voter model consensus times on the torus in $\Z^d$}. \emph{Ann. Probab.} \textbf{17} (1989), 1333--1366.
+\bibitem{tor} D. C. Torney. \href{https://digital.library.unt.edu/ark:/67531/metadc1058964/}{Eigenmodes of a random walk on a 2-D lattice torus with one trap}. Los Alamos report (1988).
+\bibitem{gs} L. Giuggioli and S. Sarvaharman. \href{https://doi.org/10.1088/1751-8121/ac8587}{Spatio-temporal dynamics of random transmission events: from information sharing to epidemic spread}. \emph{J. Phys. A} \textbf{55} (2022), 375005.
+\bibitem{ey} F. Ecevit and C. Y. Y{\i}ld{\i}r{\i}m. \href{https://arxiv.org/abs/2208.08563}{The pseudoinverse of the Laplacian matrix: Asymptotic behavior of its trace}. arXiv:2208.08563 (2022).
+\end{thebibliography}
+\endgroup
+\end{document}
+
